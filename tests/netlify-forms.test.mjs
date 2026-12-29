@@ -186,7 +186,7 @@ test('a second submit while one is in flight sends nothing', async () => {
 });
 
 test('the contact and subcontractor forms carry the markup Netlify needs', () => {
-  for (const [page, name, multipart] of [['contact/index.html', 'quote', false], ['subcontractors/index.html', 'subcontractor', true]]) {
+  for (const [page, name, multipart] of [['contact/index.html', 'contact', false], ['subcontractors/index.html', 'subcontractor', true]]) {
     const html = readFileSync(join(ROOT, page), 'utf8');
     const all = tags(html);
     const form = all.find(tag => tag.name === 'form' && tag.attrs['data-ii-form'] !== undefined);
