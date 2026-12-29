@@ -71,7 +71,7 @@ Suggested editable content, whatever the builder:
 | Service lines (5) | Name, anchor, icon, short description, scope list, photo | Home bento and sheet, Services sections and route diagram, About "What we build" |
 | Coverage | Per state: status (office, licensed, expansion); headquarters city, address and map link (shared with Headquarters); company phone and email | Home `#footprint`, Services `#coverage` (tile map and its state lists must stay in sync) |
 | Safety record | EMR, TRIR, DART, OSHA recordables, reporting year; certification categories | Home teaser, Safety |
-| Leaders | Name, title, short bio, portrait | About |
+| Leaders (3) | Name, title, bio (`ii-leader__bio`), portrait | About |
 | Testimonials | Quote, name, source (for example "Google review"), permission confirmed | Home |
 | FAQ items | Question, answer, page | Home, Careers, Contact |
 | Headquarters | Label, address, map link | Footer, About, Contact, coverage map key |

@@ -14,7 +14,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 ## About `/about/`
 
 - **For**: subcontractors, job seekers and PE buyers alike: who runs the company, how it works, where it is going.
-- **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with dedicated leadership, experienced crews and local operations) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, licensed states, founded, safety record, services) → history `#history` (Timeline: founding in 2020, the Colorado headquarters, an independent company; later years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (LeaderCard grid with PhotoSlot portraits) → headquarters `#offices` → AudiencePaths → CTABand.
+- **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with dedicated leadership, experienced crews and local operations) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, licensed states, founded, safety record, services) → history `#history` (Timeline: founding in 2020, the Colorado headquarters, an independent company; later years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (three LeaderCards with bios and PhotoSlot portraits) → headquarters `#offices` → AudiencePaths → CTABand.
 - **Primary action**: Contact us; secondary paths to Careers and Subcontractor Inquiry.
 - **Client inputs**: milestone years; leadership portraits.
 

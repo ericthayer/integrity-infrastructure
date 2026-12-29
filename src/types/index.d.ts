@@ -131,7 +131,7 @@ export interface AudiencePathsProps { paths: { title: string; body: string; link
 export interface TimelineProps { items: { year?: string; title: string; body?: string; pending?: boolean }[] }
 
 /** `<li class="ii-leader">` in `<ul class="ii-leaders">`. */
-export interface LeaderCardProps { name?: string; role?: string; photo?: { src: string; alt: string }; pending?: boolean }
+export interface LeaderCardProps { name?: string; role?: string; bio?: string; photo?: { src: string; alt: string }; pending?: boolean }
 
 /** `<div class="ii-safety">`: a SpecPlate of metrics plus a checklist of programs. */
 export interface SafetyRecordProps { metrics: SpecPlateProps; programs: string[] }
