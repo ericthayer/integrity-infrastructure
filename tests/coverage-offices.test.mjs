@@ -158,7 +158,7 @@ test('every coverage map links its office tiles to rows with the address, map li
       assert.match(row, /opens in a new tab/, `${file}: ${code} map link announces the new tab`);
     }
     const contact = /<dd class="ii-coverage__item ii-coverage__contact">[\s\S]*?<\/dd>/.exec(figure)?.[0] ?? '';
-    assert.match(contact, /href="tel:\+15035025339"[^>]*>[\s\S]*?\(503\) 502-5339<\/a>/, `${file}: phone`);
+    assert.match(contact, /href="tel:\+15038585234"[^>]*>[\s\S]*?\(503\) 858-5234<\/a>/, `${file}: phone`);
     assert.match(contact, /href="mailto:info@integrityinfrastructure\.com"/, `${file}: email`);
   }
 });

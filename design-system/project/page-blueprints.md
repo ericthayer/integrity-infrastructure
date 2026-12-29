@@ -2,27 +2,27 @@
 
 Seven pages, built from the components in this system. Each blueprint lists who the page is for, the sections in order (component names in parentheses), the one primary action, and the content the client still has to supply. The website is built in Lit Fiber, the client's chosen concept, and the finished static pages in the repository (`index.html`, `about/`, `services/`, `safety/`, `careers/`, `subcontractors/`, `contact/`) are the reference for the WordPress build. Home was also explored in Work Light, As-Built and Crew; those concepts are archived.
 
-Site-wide: SiteHeader (island) and SiteFooter on every page; one label per intent ("Request a quote", "Call (503) 502-5339", "View open roles", "Start an inquiry", "Request our safety packet"); stable anchor IDs for deep links; 301 redirects from the live URLs (below). The footer carries the brand line "Fiber and utility construction, from long-haul routes to residential locations.", company links, both offices, phone and email, LinkedIn and Instagram, and a contractor licenses line that stays pending until the client supplies the numbers. Inner pages load no GSAP and no three.js.
+Site-wide: SiteHeader (island) and SiteFooter on every page; one label per intent ("Contact us", "Call (503) 858-5234", "View open roles", "Start an inquiry", "Request our safety packet"); stable anchor IDs for deep links; 301 redirects from the live URLs (below). The footer carries the brand line "Fiber and utility construction, from long-haul routes to residential locations.", company links, both offices, phone and email, LinkedIn and Instagram, and a contractor licenses line that stays pending until the client supplies the numbers. Inner pages load no GSAP and no three.js.
 
 ## Home `/`
 
 - **For**: every audience; route each to the right next step in one screen.
 - **Sections**: Hero (`ii-hero--scene`, FiberScene, "Built to carry the signal.") → services `#services` (ServiceIndex bento, five lines, long-haul first; the lead ends "We build to the home, never inside it.") → why partners choose Integrity (CardStack: accurate billing, quality execution, straight answers, crews that grow) → safety teaser (SafetyRecord beside checks, link to Safety) → footprint `#footprint` (CoverageMap) → Ways of BEING (ValuesBand rail, heading visually hidden) → hire, join, partner (AudiencePaths) → what partners say (Testimonial set) → FAQ, including "Do you install internet service inside homes?" → CTABand.
-- **Primary action**: Request a quote.
+- **Primary action**: Contact us.
 - **Client inputs**: expansion states for the map; any additional reviews with permission to publish.
 
 ## About `/about/`
 
 - **For**: subcontractors, job seekers and PE buyers alike: who runs the company, how it works, where it is going.
 - **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with dedicated leadership, experienced crews and local operations) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, licensed states, founded, safety record, services) → history `#history` (Timeline: founding in 2020, the Colorado headquarters, an independent company; later years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (LeaderCard grid with PhotoSlot portraits) → headquarters `#offices` → AudiencePaths → CTABand.
-- **Primary action**: Request a quote; secondary paths to Careers and Subcontractor Inquiry.
+- **Primary action**: Contact us; secondary paths to Careers and Subcontractor Inquiry.
 - **Client inputs**: milestone years; leadership portraits.
 
 ## Services `/services/`
 
 - **For**: bid partners, utilities, carriers, builders and public agencies scoping work.
 - **Sections**: PageHeader ("From the long-haul route to the home.") → where we build `#route` (RouteDiagram: long-haul backbone, middle mile, neighborhood distribution, to the home, and a muted "In-home installation: Not our scope" node) → one section per service line with anchors `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration` (FeatureSplit alternating with spec rows: method, typical scope, equipment pending; PhotoSlot where no photo exists)  → where we work `#coverage` (CoverageMap) → CTABand.
-- **Primary action**: Request a quote (`/contact/?service=<anchor>#quote` preselects the service).
+- **Primary action**: Contact us (`/contact/?service=<anchor>#quote` preselects the service).
 - **Client inputs**: equipment list per service; where the build stops at the home; expansion states; photos of aerial, boring and restoration crews (the shot list).
 
 ## Safety `/safety/`
@@ -51,7 +51,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 
 - **For**: anyone ready to talk; the quote form lives here.
 - **Sections**: PageHeader → headquarters `#offices` (Sherwood, OR and Centennial, CO with map links) → contact methods (CallLink, email, emergency repair Notice with the after-hours line pending) → QuoteForm at `#quote` with a Topic select first (Request a quote, Safety documents, Subcontracting, Careers, General question), preset from `?topic=` and `?service=` → FAQ `#faq`.
-- **Primary action**: Request a quote.
+- **Primary action**: Contact us.
 - **Client inputs**: which inbox each topic routes to; office hours; whether there is an after-hours emergency line.
 
 ## Redirects from the live site

@@ -52,6 +52,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 ## 3. Site shell (identical on every page)
 
 - Skip link, island header (`ii-header--island`), veil drawer, footer: copied from `concepts/lit-fiber/index.html`, then:
+  - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
   - nav and drawer links point to clean URLs; the current page's nav and drawer links carry `aria-current="page"`; the brand link goes to `/`.
   - footer brand line: "Fiber and utility construction, from long-haul routes to residential locations." (no tagline, no Corps line).
   - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Headquarters (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
@@ -65,7 +66,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 Section stacks; component names in parentheses. Eyebrows at most one per three sections (`tools/check.mjs`). One H1 per page.
 
 ### Home `/`
-1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on long-haul plus residential reach. Actions: Request a quote, Our services.
+1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on long-haul plus residential reach. Actions: Contact us, Our services.
 2. Services (bento): five tiles, Long-haul first with photo and scope list. Section lead ends "We build to the home, never inside it."
 3. Why partners choose Integrity (CardStack): Accurate billing, Quality execution, Straight answers (honest), Crews that grow.
 4. Safety teaser (SafetyRecord glass + checks + link to `/safety/`).

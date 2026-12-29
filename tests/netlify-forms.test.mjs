@@ -206,7 +206,7 @@ test('the contact and subcontractor forms carry the markup Netlify needs', () =>
     const error = all.find(tag => 'data-ii-submit-error' in tag.attrs);
     assert.equal(error?.attrs.role, 'alert', `${page}: error notice`);
     assert.ok('hidden' in error.attrs, `${page}: error notice starts hidden`);
-    assert.ok(html.includes('tel:+15035025339') && html.includes('mailto:info@integrityinfrastructure.com'), `${page}: fallbacks`);
+    assert.ok(html.includes('tel:+15038585234') && html.includes('mailto:info@integrityinfrastructure.com'), `${page}: fallbacks`);
     assert.ok(all.some(tag => 'data-ii-success' in tag.attrs), `${page}: success notice`);
   }
 });

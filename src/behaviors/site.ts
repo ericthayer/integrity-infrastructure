@@ -171,7 +171,7 @@ function messageFor(control: FormControl): string {
     return 'Enter ' + label.toLowerCase();
   }
   if (v.typeMismatch && control.type === 'email') return 'Enter an email address like name@company.com';
-  if (v.patternMismatch && control.type === 'tel') return 'Enter a phone number like (503) 502-5339';
+  if (v.patternMismatch && control.type === 'tel') return 'Enter a phone number like (503) 858-5234';
   if (v.tooShort && !(control instanceof HTMLSelectElement)) return label + ' must be at least ' + control.minLength + ' characters';
   return 'Check ' + label.toLowerCase();
 }

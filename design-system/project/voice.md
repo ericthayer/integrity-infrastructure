@@ -26,14 +26,14 @@ Integrity Infrastructure sounds like a foreman who respects your time: direct, s
 
 | Intent | Label | Where it goes |
 |---|---|---|
-| Quote | Request a quote | Contact page, `#quote` |
-| Call | Call (503) 502-5339, or the number alone | `tel:+15035025339` |
+| Contact | Contact us | Contact page |
+| Call | Call (503) 858-5234, or the number alone | `tel:+15038585234` |
 | Careers | View open roles | Careers page, `#open-roles` |
 | Partner | Start an inquiry | Subcontractor Inquiry page, `#inquiry` |
 | Safety documents | Request our safety packet | Contact page, `?topic=safety#quote` |
 | Learn | Our services / See our safety program / About Integrity | The page named |
 
-One label per intent across the whole site. "Get a quote", "Contact us for a quote" and "Get in touch" are all retired in favor of the labels above.
+One label per intent across the whole site. "Request a quote", "Get a quote", "Contact us for a quote" and "Get in touch" are all retired in favor of the labels above (client request, December 2026).
 
 ## Forms and errors
 
