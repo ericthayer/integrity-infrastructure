@@ -80,17 +80,12 @@
 @media (min-width: 1024px) {
   .ii-home-values {
     --ii-values-pad: min(var(--section-space), max(var(--space-4) + var(--header-h), 16svh));
-    --ii-values-head-gap: min(var(--space-12), 6svh);
     --ii-values-rail-pad: min(var(--space-10), 5svh);
     padding-top: var(--ii-values-pad);
   }
-  .ii-home-values .ii-section-head {
-    margin-bottom: var(--ii-values-head-gap);
-  }
   .ii-home-values .ii-home-rail {
     --ii-rail-fit: calc(
-      100svh - var(--ii-values-pad) - 2.2 * var(--fs-heading-xl) - var(--ii-values-head-gap)
-        - var(--ii-values-rail-pad) - var(--space-6)
+      100svh - var(--ii-values-pad) - var(--ii-values-rail-pad) - var(--space-6)
     );
     padding-top: var(--ii-values-rail-pad);
   }

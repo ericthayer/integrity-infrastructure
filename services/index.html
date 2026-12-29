@@ -290,32 +290,11 @@
     </div>
   </section>
 
-  <section class="ii-section ii-services-process" id="process" aria-labelledby="process-title">
-    <div class="ii-container ii-two-col">
-      <div class="ii-section-head" data-ii-reveal>
-        <h2 class="ii-h2" id="process-title">How a project runs</h2>
-        <p class="ii-lead ii-muted">The same five steps on every route. The last one is where accurate billing comes from.</p>
-        <div class="ii-services-billing ii-shell">
-          <svg class="ii-icon" data-ii-icon="receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" /></svg>
-          <h3 class="ii-h5">Accurate billing</h3>
-          <p class="ii-muted">Every invoice matches the as-builts: the footage and units built in the field, line for line.</p>
-        </div>
-      </div>
-      <ol class="ii-timeline ii-services-steps" role="list" data-ii-reveal="stagger">
-        <li class="ii-timeline__item"><span class="ii-timeline__year">01</span><h3 class="ii-h5">Scope</h3><p class="ii-muted">We confirm the scope, footage, locations, schedule and site conditions with you.</p></li>
-        <li class="ii-timeline__item"><span class="ii-timeline__year">02</span><h3 class="ii-h5">Plan</h3><p class="ii-muted">Crews, equipment, traffic control and 811 locates are set before work starts.</p></li>
-        <li class="ii-timeline__item"><span class="ii-timeline__year">03</span><h3 class="ii-h5">Build</h3><p class="ii-muted">Underground, aerial and splicing crews build to the plan and the spec.</p></li>
-        <li class="ii-timeline__item"><span class="ii-timeline__year">04</span><h3 class="ii-h5">Restore</h3><p class="ii-muted">Roads, driveways and sidewalks are restored to local standards before we leave.</p></li>
-        <li class="ii-timeline__item"><span class="ii-timeline__year">05</span><h3 class="ii-h5">Close out</h3><p class="ii-muted">As-built documentation of what we built, and billing that matches it.</p></li>
-      </ol>
-    </div>
-  </section>
-
   <section class="ii-section" id="coverage" aria-labelledby="coverage-title">
     <div class="ii-container">
       <div class="ii-section-head" data-ii-reveal>
         <h2 class="ii-h2" id="coverage-title">Where we work</h2>
-        <p class="ii-lead ii-muted">Offices in Sherwood, Oregon and Centennial, Colorado. Licensed and expansion states are listed here as they are confirmed.</p>
+        <p class="ii-lead ii-muted">Headquarters in Sherwood, Oregon and Centennial, Colorado, with contractor licenses in seven western states.</p>
       </div>
       <!-- CoverageMap: canonical markup and how to mark a state in src/partials/site/coverage.html.
            Change a state's tile data-status and its list entry together. Real data only. -->
@@ -325,8 +304,8 @@
           <li class="ii-usmap__tile" data-state="ME">ME</li>
           <li class="ii-usmap__tile" data-state="VT">VT</li>
           <li class="ii-usmap__tile" data-state="NH">NH</li>
-          <li class="ii-usmap__tile" data-state="WA">WA</li>
-          <li class="ii-usmap__tile" data-state="ID">ID</li>
+          <li class="ii-usmap__tile" data-state="WA" data-status="licensed">WA</li>
+          <li class="ii-usmap__tile" data-state="ID" data-status="licensed">ID</li>
           <li class="ii-usmap__tile" data-state="MT">MT</li>
           <li class="ii-usmap__tile" data-state="ND">ND</li>
           <li class="ii-usmap__tile" data-state="MN">MN</li>
@@ -337,7 +316,7 @@
           <li class="ii-usmap__tile" data-state="RI">RI</li>
           <li class="ii-usmap__tile" data-state="MA">MA</li>
           <li class="ii-usmap__tile" data-state="OR" data-status="office"><a class="ii-usmap__pin" href="#coverage-office-or" tabindex="-1" data-ii-office-pin="OR">OR</a></li>
-          <li class="ii-usmap__tile" data-state="NV">NV</li>
+          <li class="ii-usmap__tile" data-state="NV" data-status="licensed">NV</li>
           <li class="ii-usmap__tile" data-state="WY">WY</li>
           <li class="ii-usmap__tile" data-state="SD">SD</li>
           <li class="ii-usmap__tile" data-state="IA">IA</li>
@@ -347,7 +326,7 @@
           <li class="ii-usmap__tile" data-state="NJ">NJ</li>
           <li class="ii-usmap__tile" data-state="CT">CT</li>
           <li class="ii-usmap__tile" data-state="CA">CA</li>
-          <li class="ii-usmap__tile" data-state="UT">UT</li>
+          <li class="ii-usmap__tile" data-state="UT" data-status="licensed">UT</li>
           <li class="ii-usmap__tile" data-state="CO" data-status="office"><a class="ii-usmap__pin" href="#coverage-office-co" tabindex="-1" data-ii-office-pin="CO">CO</a></li>
           <li class="ii-usmap__tile" data-state="NE">NE</li>
           <li class="ii-usmap__tile" data-state="MO">MO</li>
@@ -356,7 +335,7 @@
           <li class="ii-usmap__tile" data-state="VA">VA</li>
           <li class="ii-usmap__tile" data-state="MD">MD</li>
           <li class="ii-usmap__tile" data-state="DE">DE</li>
-          <li class="ii-usmap__tile" data-state="AZ">AZ</li>
+          <li class="ii-usmap__tile" data-state="AZ" data-status="licensed">AZ</li>
           <li class="ii-usmap__tile" data-state="NM">NM</li>
           <li class="ii-usmap__tile" data-state="KS">KS</li>
           <li class="ii-usmap__tile" data-state="AR">AR</li>
@@ -376,22 +355,22 @@
         <div class="ii-coverage__key">
           <dl class="ii-coverage__list">
             <div class="ii-coverage__group" data-status="office">
-              <dt><span class="ii-coverage__swatch" data-status="office" aria-hidden="true"></span>Offices</dt>
+              <dt><span class="ii-coverage__swatch" data-status="office" aria-hidden="true"></span>Headquarters</dt>
               <dd class="ii-coverage__item">
                 <details class="ii-coverage__office" name="ii-coverage-office" data-ii-office-entry="OR">
-                  <summary class="ii-coverage__summary"><span class="ii-coverage__name">Oregon</span> <span class="ii-coverage__meta">Sherwood office<svg class="ii-icon ii-coverage__chevron" data-ii-icon="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6l6 -6" /></svg></span></summary>
+                  <summary class="ii-coverage__summary"><span class="ii-coverage__name">Oregon</span> <span class="ii-coverage__meta">Sherwood<svg class="ii-icon ii-coverage__chevron" data-ii-icon="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6l6 -6" /></svg></span></summary>
                   <div class="ii-coverage__office-body" id="coverage-office-or">
                     <address>13565 SW Tualatin Sherwood Road, Suite 800<br>Sherwood, OR 97140</address>
-                    <a class="ii-arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=13565%20SW%20Tualatin%20Sherwood%20Road%2C%20Suite%20800%2C%20Sherwood%2C%20OR%2097140" target="_blank" rel="noopener">Open in Google Maps<span class="ii-visually-hidden">: Sherwood office (opens in a new tab)</span><svg class="ii-icon" data-ii-icon="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" /> <path d="M11 13l9 -9" /> <path d="M15 4h5v5" /></svg></a>
+                    <a class="ii-arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=13565%20SW%20Tualatin%20Sherwood%20Road%2C%20Suite%20800%2C%20Sherwood%2C%20OR%2097140" target="_blank" rel="noopener">Open in Google Maps<span class="ii-visually-hidden">: Sherwood headquarters (opens in a new tab)</span><svg class="ii-icon" data-ii-icon="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" /> <path d="M11 13l9 -9" /> <path d="M15 4h5v5" /></svg></a>
                   </div>
                 </details>
               </dd>
               <dd class="ii-coverage__item">
                 <details class="ii-coverage__office" name="ii-coverage-office" data-ii-office-entry="CO">
-                  <summary class="ii-coverage__summary"><span class="ii-coverage__name">Colorado</span> <span class="ii-coverage__meta">Centennial office<svg class="ii-icon ii-coverage__chevron" data-ii-icon="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6l6 -6" /></svg></span></summary>
+                  <summary class="ii-coverage__summary"><span class="ii-coverage__name">Colorado</span> <span class="ii-coverage__meta">Centennial<svg class="ii-icon ii-coverage__chevron" data-ii-icon="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6l6 -6" /></svg></span></summary>
                   <div class="ii-coverage__office-body" id="coverage-office-co">
                     <address>8085 S Chester St, Suite 220<br>Centennial, CO 80112</address>
-                    <a class="ii-arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=8085%20S%20Chester%20St%2C%20Suite%20220%2C%20Centennial%2C%20CO%2080112" target="_blank" rel="noopener">Open in Google Maps<span class="ii-visually-hidden">: Centennial office (opens in a new tab)</span><svg class="ii-icon" data-ii-icon="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" /> <path d="M11 13l9 -9" /> <path d="M15 4h5v5" /></svg></a>
+                    <a class="ii-arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=8085%20S%20Chester%20St%2C%20Suite%20220%2C%20Centennial%2C%20CO%2080112" target="_blank" rel="noopener">Open in Google Maps<span class="ii-visually-hidden">: Centennial headquarters (opens in a new tab)</span><svg class="ii-icon" data-ii-icon="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" /> <path d="M11 13l9 -9" /> <path d="M15 4h5v5" /></svg></a>
                   </div>
                 </details>
               </dd>
@@ -402,7 +381,13 @@
             </div>
             <div class="ii-coverage__group" data-status="licensed">
               <dt><span class="ii-coverage__swatch" data-status="licensed" aria-hidden="true"></span>Licensed</dt>
-              <dd class="ii-coverage__item"><span class="ii-pending">Client to provide</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Arizona</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Colorado</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Idaho</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Nevada</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Oregon</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Utah</span></dd>
+              <dd class="ii-coverage__item"><span class="ii-coverage__name">Washington</span></dd>
             </div>
             <div class="ii-coverage__group" data-status="expansion">
               <dt><span class="ii-coverage__swatch" data-status="expansion" aria-hidden="true"></span>Expansion</dt>
@@ -413,38 +398,8 @@
         <figcaption class="ii-coverage__caption">Coverage by state, one tile per state. Plain tiles have no listed status.</figcaption>
       </figure>
       <div class="ii-services-coverage-note" data-ii-reveal>
-        <p>Tell us where your project is, and we will confirm coverage before we quote.</p>
+        <p>Not sure we cover your site? Send us the location and we will tell you.</p>
         <a class="ii-arrow-link" href="/contact/#quote">Request a quote<svg class="ii-icon" data-ii-icon="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="ii-section" id="faq" aria-labelledby="faq-title">
-    <div class="ii-container ii-faq-layout">
-      <div class="ii-section-head">
-        <h2 class="ii-h2" id="faq-title">Questions about our scope</h2>
-      </div>
-      <div class="ii-faq">
-        <details class="ii-faq__item" name="faq" open>
-          <summary class="ii-faq__q"><span>Do you install internet service inside homes?</span><svg class="ii-icon ii-faq__icon" data-ii-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5l0 14" /> <path d="M5 12l14 0" /></svg></summary>
-          <div class="ii-faq__a"><p>No. We build fiber up to residential locations, and the internet provider handles installation inside the home.</p></div>
-        </details>
-        <details class="ii-faq__item" name="faq">
-          <summary class="ii-faq__q"><span>Can one contractor handle the whole route?</span><svg class="ii-icon ii-faq__icon" data-ii-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5l0 14" /> <path d="M5 12l14 0" /></svg></summary>
-          <div class="ii-faq__a"><p>Yes. Underground construction, aerial work, splicing and restoration are all available from one contractor, so one company is accountable for the route, from the backbone to the residential location.</p></div>
-        </details>
-        <details class="ii-faq__item" name="faq">
-          <summary class="ii-faq__q"><span>Do you offer maintenance and emergency repair?</span><svg class="ii-icon ii-faq__icon" data-ii-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5l0 14" /> <path d="M5 12l14 0" /></svg></summary>
-          <div class="ii-faq__a"><p>Yes. We provide scheduled maintenance and emergency repair so your infrastructure stays operational and reliable.</p></div>
-        </details>
-        <details class="ii-faq__item" name="faq">
-          <summary class="ii-faq__q"><span>Which states do you work in?</span><svg class="ii-icon ii-faq__icon" data-ii-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5l0 14" /> <path d="M5 12l14 0" /></svg></summary>
-          <div class="ii-faq__a"><p>Our offices are in Sherwood, Oregon and Centennial, Colorado. Licensed states are listed under <a href="#coverage">Where we work</a> as they are confirmed.</p></div>
-        </details>
-        <details class="ii-faq__item" name="faq">
-          <summary class="ii-faq__q"><span>What do you need for a quote?</span><svg class="ii-icon ii-faq__icon" data-ii-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5l0 14" /> <path d="M5 12l14 0" /></svg></summary>
-          <div class="ii-faq__a"><p>The scope of work, the approximate footage, the project location, your timing and the site conditions, such as road crossings or surfaces to restore. Send them through the <a href="/contact/#quote">quote form</a>, or call <a href="tel:+15035025339">(503) 502-5339</a>.</p></div>
-        </details>
       </div>
     </div>
   </section>
@@ -483,7 +438,7 @@
         </ul>
       </nav>
       <div>
-        <p class="ii-footer__heading">Offices</p>
+        <p class="ii-footer__heading">Headquarters</p>
         <address class="ii-footer__office"><strong>Oregon</strong><br>13565 SW Tualatin Sherwood Road, Suite 800<br>Sherwood, OR 97140</address>
         <address class="ii-footer__office"><strong>Colorado</strong><br>8085 S Chester St, Suite 220<br>Centennial, CO 80112</address>
       </div>
@@ -501,7 +456,18 @@
     </div>
     <div class="ii-footer__legal">
       <p>&copy; <span data-ii-year>2026</span> Integrity Infrastructure. All rights reserved.</p>
-      <p>Contractor licenses: <span class="ii-pending">Client to provide</span></p>
+      <div class="ii-footer__licenses">
+        <p id="ii-footer-licenses">Contractor licenses</p>
+        <ul role="list" aria-labelledby="ii-footer-licenses">
+          <li>AZ 341515</li>
+          <li>CO 0855884L (Colorado Springs)</li>
+          <li>ID 057944 and RCE-59481</li>
+          <li>NV 0094452</li>
+          <li>OR 231323</li>
+          <li>UT 12432151-5501</li>
+          <li>WA INTEGIL794M3</li>
+        </ul>
+      </div>
     </div>
   </div>
 </footer>

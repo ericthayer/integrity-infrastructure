@@ -28,7 +28,7 @@ Never edit the skip link, header, drawer or footer on one page only: they must s
 | Page | Anchors |
 |---|---|
 | `/` | `#services`, `#footprint` |
-| `/services/` | `#route`, `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration`, `#process`, `#coverage`, `#faq` |
+| `/services/` | `#route`, `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration`, `#coverage` |
 | `/safety/` | `#record`, `#certifications`, `#practices`, `#safety-packet` |
 | `/about/` | `#mission`, `#company`, `#history`, `#leadership`, `#offices` |
 | `/careers/` | `#why`, `#roles`, `#open-roles`, `#hiring` |

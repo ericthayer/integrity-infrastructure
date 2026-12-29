@@ -7,23 +7,23 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 ## Home `/`
 
 - **For**: every audience; route each to the right next step in one screen.
-- **Sections**: Hero (`ii-hero--scene`, FiberScene, "Built to carry the signal.") → services `#services` (ServiceIndex bento, five lines, long-haul first; the lead ends "We build to the home, never inside it.") → why partners choose Integrity (CardStack: accurate billing, quality execution, straight answers, crews that grow) → safety teaser (SafetyRecord beside checks, link to Safety) → footprint `#footprint` (CoverageMap) → Ways of BEING (ValuesBand rail, the mantra as title) → hire, join, partner (AudiencePaths) → what partners say (Testimonial set) → FAQ, including "Do you install internet service inside homes?" → CTABand.
+- **Sections**: Hero (`ii-hero--scene`, FiberScene, "Built to carry the signal.") → services `#services` (ServiceIndex bento, five lines, long-haul first; the lead ends "We build to the home, never inside it.") → why partners choose Integrity (CardStack: accurate billing, quality execution, straight answers, crews that grow) → safety teaser (SafetyRecord beside checks, link to Safety) → footprint `#footprint` (CoverageMap) → Ways of BEING (ValuesBand rail, heading visually hidden) → hire, join, partner (AudiencePaths) → what partners say (Testimonial set) → FAQ, including "Do you install internet service inside homes?" → CTABand.
 - **Primary action**: Request a quote.
-- **Client inputs**: licensed and expansion states for the map; any additional reviews with permission to publish.
+- **Client inputs**: expansion states for the map; any additional reviews with permission to publish.
 
 ## About `/about/`
 
 - **For**: subcontractors, job seekers and PE buyers alike: who runs the company, how it works, where it is going.
-- **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with its own leadership, crews and offices) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, offices, licensed states, founded, crew size, pending where unknown) → history `#history` (Timeline: founding, the Colorado office, an independent company; years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (LeaderCard grid with PhotoSlot portraits) → offices `#offices` → AudiencePaths → CTABand.
+- **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with dedicated leadership, experienced crews and local operations) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, licensed states, founded, safety record, services) → history `#history` (Timeline: founding in 2020, the Colorado headquarters, an independent company; later years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (LeaderCard grid with PhotoSlot portraits) → headquarters `#offices` → AudiencePaths → CTABand.
 - **Primary action**: Request a quote; secondary paths to Careers and Subcontractor Inquiry.
-- **Client inputs**: founding year and milestones; leadership names, titles, short bios and portraits; headquarters; crew size if they want it published; office addresses after the separation.
+- **Client inputs**: milestone years; leadership portraits.
 
 ## Services `/services/`
 
 - **For**: bid partners, utilities, carriers, builders and public agencies scoping work.
-- **Sections**: PageHeader ("From the long-haul route to the home.") → where we build `#route` (RouteDiagram: long-haul backbone, middle mile, neighborhood distribution, to the home, and a muted "In-home installation: Not our scope" node) → one section per service line with anchors `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration` (FeatureSplit alternating with spec rows: method, typical scope, equipment pending; PhotoSlot where no photo exists) → how a project runs `#process` (Timeline as a process: scope, plan, build, restore, close out with as-builts and billing that matches them) → where we work `#coverage` (CoverageMap) → FAQ `#faq` → CTABand.
+- **Sections**: PageHeader ("From the long-haul route to the home.") → where we build `#route` (RouteDiagram: long-haul backbone, middle mile, neighborhood distribution, to the home, and a muted "In-home installation: Not our scope" node) → one section per service line with anchors `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration` (FeatureSplit alternating with spec rows: method, typical scope, equipment pending; PhotoSlot where no photo exists)  → where we work `#coverage` (CoverageMap) → CTABand.
 - **Primary action**: Request a quote (`/contact/?service=<anchor>#quote` preselects the service).
-- **Client inputs**: equipment list per service; where the build stops at the home; licensed and expansion states; photos of aerial, boring and restoration crews (the shot list).
+- **Client inputs**: equipment list per service; where the build stops at the home; expansion states; photos of aerial, boring and restoration crews (the shot list).
 
 ## Safety `/safety/`
 
@@ -37,7 +37,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 - **For**: field technicians, splicers, drill operators, lineworkers, CDL drivers and office staff, mostly on phones.
 - **Sections**: PageHeader (people-first, crew photo, "Growing People. Connecting Possibilities..") → why Integrity `#why` (BenefitList: training and coaching, safety, values, pay and benefits pending) → roles we hire `#roles` (trade tags and short descriptions) → open roles `#open-roles` (JobList from the Paylocity feed, with a direct link to the Paylocity board) → hiring process `#hiring` (Timeline as steps) → crew voice (Testimonial slot, pending) → FAQ → CTABand "View open roles".
 - **Primary action**: View open roles, then apply on Paylocity.
-- **Client inputs**: the Paylocity company ID, plugin and feed; benefits and pay practices; the hiring steps; crew photos and a short quote from a crew member (with permission).
+- **Client inputs**:  the Paylocity plugin and feed; benefits and pay practices; crew photos and a short quote from a crew member (with permission).
 - **Replace**: the live nav's Careers link points to CareerPlug; retire it.
 
 ## Subcontractor Inquiry `/subcontractors/`
@@ -50,7 +50,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 ## Contact `/contact/`
 
 - **For**: anyone ready to talk; the quote form lives here.
-- **Sections**: PageHeader → contact methods (CallLink, email, emergency repair Notice with the after-hours line pending) → QuoteForm at `#quote` with a Topic select first (Request a quote, Safety documents, Subcontracting, Careers, General question), preset from `?topic=` and `?service=` → offices `#offices` (Sherwood, OR and Centennial, CO with map links) → FAQ `#faq`.
+- **Sections**: PageHeader → headquarters `#offices` (Sherwood, OR and Centennial, CO with map links) → contact methods (CallLink, email, emergency repair Notice with the after-hours line pending) → QuoteForm at `#quote` with a Topic select first (Request a quote, Safety documents, Subcontracting, Careers, General question), preset from `?topic=` and `?service=` → FAQ `#faq`.
 - **Primary action**: Request a quote.
 - **Client inputs**: which inbox each topic routes to; office hours; whether there is an after-hours emergency line.
 

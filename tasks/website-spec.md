@@ -39,7 +39,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
    - "ISP installation" is retired: the live copy ("residential and commercial ISP installation") describes exactly the indoor work the client says it does not do. Old anchor `#isp-installation` is not kept.
    - Client to confirm: where the build stops (for example, drop to an exterior terminal).
 8. **Coverage map** is a tile-grid cartogram (one equal tile per state, postal code inside), not geographic paths: every state is legible at 375 px including the Northeast, no map data dependency, about 4 KB of HTML. Status per tile via `data-status="office|licensed|expansion"`; statuses are shown by fill **and** a glyph pattern plus legend, never by color alone. The visual grid is `aria-hidden`; the accessible content is a visible list of states per status beside it.
-   - Known: Oregon and Colorado have offices. Licensed and expansion states are client inputs, rendered as `ii-pending` until supplied. Data is authored in the HTML (attributes and list), documented in the component comment.
+   - Known (December 2026): headquarters in Oregon and Colorado; licensed in AZ, CO, ID, NV, OR, UT and WA. Expansion states are a client input, rendered as `ii-pending` until supplied. Data is authored in the HTML (attributes and list), documented in the component comment.
 9. **Paylocity.** Careers uses the existing JobList (`[data-ii-jobs][data-src]`). v1 points it at a same-origin stub `/data/jobs.json` (Vite `public/`, sample roles labeled "(sample)"). Production options, in order: the WordPress Paylocity plugin's markup styled with `ii-job*` classes; a server-side proxy of the Recruiting job feed (the feed is customer-provisioned and authenticated, so never fetched from the browser); last resort an iframe in `ii-embed`. A direct link to the company's Paylocity board (`recruiting.paylocity.com/Recruiting/Jobs/All/<companyId>`, client to provide) is always visible. Production wiring is owned by the WordPress developers.
 10. **Tagline.** "Growing People. Connecting Possibilities." appears on Careers (page title) and About (mission section) only; not in the footer or on Home. Working copy until Bradley confirms with Jeff.
 11. **Brand pillars to copy.** Mission-oriented, top-quality execution, honest, professional, integrity. Differentiators, in this order: accurate billing, quality execution, investment in people. The Home card stack carries them.
@@ -54,8 +54,8 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 - Skip link, island header (`ii-header--island`), veil drawer, footer: copied from `concepts/lit-fiber/index.html`, then:
   - nav and drawer links point to clean URLs; the current page's nav and drawer links carry `aria-current="page"`; the brand link goes to `/`.
   - footer brand line: "Fiber and utility construction, from long-haul routes to residential locations." (no tagline, no Corps line).
-  - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Offices (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
-  - footer licenses row: "Contractor licenses:" with an `ii-pending` value (benchmark: North Sky lists state license numbers in its footer; Colorado has no statewide contractor license, so the row is not split by state until the client confirms).
+  - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Headquarters (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
+  - footer licenses row: "Contractor licenses" with one entry per license number (AZ 341515, CO 0855884L for Colorado Springs, ID 057944 and RCE-59481, NV 0094452, OR 231323, UT 12432151-5501, WA INTEGIL794M3). The Safety licensing card adds the classification.
 - `<main id="main" tabindex="-1">`. Inner pages open with the page header (`ii-page-header ii-page-header--lit`, which clears the island itself).
 - `<head>`: charset, viewport, `<title>{Page} | Integrity Infrastructure</title>` (Home: "Integrity Infrastructure | Fiber and utility construction"), meta description (under 160 chars), `noindex`, `theme-color`, the two font preloads, Open Graph title/description/type, favicon links (cropped from the vector lockup until the client supplies a compact mark), the entry module.
 - `404.html` uses the same shell with no current nav item; `public/sitemap.xml` lists the seven URLs on the production domain.
@@ -70,30 +70,30 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 3. Why partners choose Integrity (CardStack): Accurate billing, Quality execution, Straight answers (honest), Crews that grow.
 4. Safety teaser (SafetyRecord glass + checks + link to `/safety/`).
 5. Footprint `#footprint` (CoverageMap) + link to `/services/#coverage`.
-6. Ways of BEING (ValuesRail) with the mantra title.
+6. Ways of BEING (ValuesRail). The heading is visually hidden (client request, December 2026); the mantra stays as the About title.
 7. Work with Integrity (AudiencePaths).
 8. What partners say (Testimonial set: Barbara Barbour, Google review; slots for further reviews).
 9. FAQ (adds "Do you install service inside homes?").
 10. CTA band.
 
 ### About `/about/`
-1. Page header. H1: the mantra. Lead: independent fiber and utility construction company, own leadership, crews and offices.
+1. Page header. H1: the mantra. Lead: the client's description of an independent company with dedicated leadership, experienced crews and established local operations.
 2. Mission (FeatureSplit, photo): "Growing People. Connecting Possibilities.."
-3. Company at a glance (SpecPlate): headquarters, offices, licensed states, founded, crew size, ownership; pending where unknown.
-4. History (Timeline): founding, Colorado office, becomes an independent company; years pending.
+3. Company at a glance (SpecPlate): ownership, headquarters, licensed states, founded (2020), safety record, services. No crew size (client removed it).
+4. History (Timeline): founding (2020), Colorado headquarters, becomes an independent company; the last two years pending.
 5. Ways of BEING (static glass grid; no GSAP).
 6. Leadership (LeaderCard x4, PhotoSlot portraits, pending names).
-7. Offices (two office cards with map links).
+7. Headquarters `#offices` (two cards with map links).
 8. AudiencePaths + CTA band.
 
 ### Services `/services/`
 1. Page header: "From the long-haul route to the home."
 2. The route (RouteDiagram, scope).
 3. Service lines (five sections with the anchors above; FeatureSplit alternating with spec rows: method, typical scope, equipment pending; PhotoSlot where no photo exists).
-4. How a project runs (Timeline as process: scope, plan, build, restore, close out with as-builts and billing that matches them).
-5. Where we work `#coverage` (CoverageMap, full).
-6. FAQ (scope questions).
-7. CTA band.
+4. Where we work `#coverage` (CoverageMap, full).
+5. CTA band.
+
+The client removed "How a project runs" and the scope FAQ (December 2026).
 
 ### Safety `/safety/`
 1. Page header: "Safety is our top priority."
@@ -123,9 +123,9 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 
 ### Contact `/contact/`
 1. Page header.
-2. Contact methods (CallLink, email, emergency Notice with after-hours line pending).
-3. Quote form `#quote` (QuoteForm with Topic select: Quote, Safety documents, Subcontracting, Careers, General; URL prefill).
-4. Offices (two cards, map links).
+2. Headquarters `#offices` (two cards, map links), directly under the header.
+3. Contact methods (CallLink, email, emergency Notice with after-hours line pending).
+4. Quote form `#quote` (QuoteForm with Topic select: Quote, Safety documents, Subcontracting, Careers, General; URL prefill).
 5. FAQ.
 
 ## 5. New components (v1)
@@ -162,6 +162,6 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 
 ## 9. Client inputs (open)
 
-Licensed and expansion states; license numbers per state; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; leadership names, titles, bios, portraits; founding year and milestones; crew size; Paylocity company ID, plugin and feed; hiring steps; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
+Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; leadership portraits; history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
 
-Also open (found in the pages): headquarters; the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; equipment per service line; Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.
+Also open (found in the pages): the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; equipment per service line; Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.

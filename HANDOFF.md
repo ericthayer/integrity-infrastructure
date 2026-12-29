@@ -53,7 +53,7 @@ Behaviors attach to `data-ii-*` attributes, so they work with markup rendered by
 | In this build | For production |
 |---|---|
 | Forms post to Netlify Forms (`data-netlify`, honeypot, `netlify-forms.ts`) | The chosen form plugin, mapped to the field classes (`ii-field`, `ii-field__label`, `ii-field__hint`, `ii-input`, `ii-select`, `ii-textarea`, `ii-field__error`, the `ii-notice` summary). Route each Topic (quote, safety, subcontracting, careers, general) to its inbox. Keep the Topic and service keys so prefill links keep working |
-| Careers reads `public/data/jobs.json` (sample roles) | The Paylocity plugin's markup styled with the `ii-job*` classes, or a server-side proxy of the company's Recruiting feed (it is authenticated: never call it from the browser). Point both Paylocity links at the company board (`recruiting.paylocity.com/Recruiting/Jobs/All/<companyId>`). Remove the sample note |
+| Careers reads `public/data/jobs.json` (sample roles) | The Paylocity plugin's markup styled with the `ii-job*` classes, or a server-side proxy of the company's Recruiting feed (it is authenticated: never call it from the browser). Both Paylocity links already point at the company board (company ID `802e9282-c5f6-40f7-b714-1a60137ba986`). Remove the sample note |
 | "Client to provide" chips (`ii-pending`) | Real content. They are counted by page in `tasks/client-review-note.md` |
 | Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, drill rig, finished restoration, training, leadership portraits |
 | `noindex` on every page, `X-Robots-Tag` and the 404 rules for `/concepts` and `/brandkit` in `netlify.toml` | Your indexing and hosting setup. The concept prototypes, brand boards and `/reference/` are not part of the site |
@@ -70,12 +70,12 @@ Suggested editable content, whatever the builder:
 | Content | Fields | Used on |
 |---|---|---|
 | Service lines (5) | Name, anchor, icon, short description, scope list, method, typical scope, equipment, photo | Home bento and sheet, Services sections, quote form services |
-| Coverage | Per state: status (office, licensed, expansion); office city, address and map link (shared with Offices); company phone and email | Home `#footprint`, Services `#coverage` (tile map and its state lists must stay in sync) |
+| Coverage | Per state: status (office, licensed, expansion); headquarters city, address and map link (shared with Headquarters); company phone and email | Home `#footprint`, Services `#coverage` (tile map and its state lists must stay in sync) |
 | Safety record | EMR, TRIR, DART, OSHA recordables, reporting year; certification categories | Home teaser, Safety |
 | Leaders | Name, title, short bio, portrait | About |
 | Testimonials | Quote, name, source (for example "Google review"), permission confirmed | Home |
-| FAQ items | Question, answer, page | Home, Services, Careers, Contact |
-| Offices | Label, address, map link | Footer, About, Contact, coverage map key |
+| FAQ items | Question, answer, page | Home, Careers, Contact |
+| Headquarters | Label, address, map link | Footer, About, Contact, coverage map key |
 | Jobs | From Paylocity: title, location, department, posted date, apply URL | Careers |
 
 ## Requirements to preserve
@@ -87,6 +87,9 @@ Suggested editable content, whatever the builder:
 
 ## Open items that affect the build
 
+- **Hide at launch until the data arrives (client request, December 2026):** the Certifications section on Safety and the pending safety list on Home. They stay in this build so the client can see what is still missing.
+
+
 - Client approval of the vector reversed lockup (no "an integrity corps company" line). A vector full-color lockup and a compact mark are still client inputs.
 - `conduit-reel.jpg` (Home, Services, Subcontractors) shows the old lockup line on a crew shirt; replace it when new photos arrive.
-- Where the build stops at the home, the tagline wording, the hiring steps, and whether safety figures are published or shared only in the safety packet.
+- Where the build stops at the home, the tagline wording, and whether safety figures are published or shared only in the safety packet.

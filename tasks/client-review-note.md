@@ -42,6 +42,10 @@ Send Tier 1 first. Partial answers are fine. Send each item as you have it. Coun
 
 Marks by page: Home 10, About 17, Services 9, Safety 13, Careers 8, Subcontractors 8, Contact 6. Total 71, including 7 footer lines.
 
+### Received December 2026
+
+Founding year (2020), headquarters, licensed states and license numbers, leadership names, roles and bios, the Paylocity company ID and the hiring steps have arrived. Crew size is no longer published. The rows below still list them as open where only part has arrived.
+
 ### Tier 1: blocks credibility, send first
 
 | Item | Why it matters | Page(s) | Owner |
