@@ -42,7 +42,7 @@ Behaviors attach to `data-ii-*` attributes, so they work with markup rendered by
 | `data-ii-offices`, `data-ii-office-pin`, `data-ii-office-entry` (sets `data-ii-office-active`, `data-ii-active`, `data-ii-open`) | `coverage-offices.ts` | Coverage map: an office tile opens its key row (address, map link) and tiles and rows highlight each other. Without JS the tile is an in-page link that opens the row |
 | `data-ii-scene`, `data-ii-scene-toggle`, `data-ii-scene-paused` | `site.ts` + three.js, `scene-toggle.ts` | Home hero strand scene and its pause control (WCAG 2.2.2) |
 | `data-ii-form`, `data-ii-error-summary`, `data-ii-success`, `data-ii-error` | `site.ts` | Inline validation, error summary that takes focus, fix-it messages |
-| `data-ii-prefill-from`, `data-ii-key` | `prefill.ts` | `/contact/?topic=safety&service=boring#quote` preselects the Topic and a service |
+| `data-ii-prefill-from`, `data-ii-key` | `prefill.ts` | `/contact/?topic=safety&service=in-home#quote` preselects the Topic and a service |
 | `data-ii-required-for`, `data-ii-optional-note` | `topic-fields.ts` | Location and Timeline are required only when the Topic is a quote |
 | `data-ii-netlify`, `data-ii-submit-error` | `netlify-forms.ts` | Review deploy only: posts to Netlify Forms. Replace in WordPress |
 | `data-ii-jobs`, `data-src`, `data-ii-jobs-empty`, `data-ii-jobs-error` | `site.ts` | Renders a JSON job feed with loading, empty and error states |
@@ -55,7 +55,7 @@ Behaviors attach to `data-ii-*` attributes, so they work with markup rendered by
 | Forms post to Netlify Forms (`data-netlify`, honeypot, `netlify-forms.ts`) | The chosen form plugin, mapped to the field classes (`ii-field`, `ii-field__label`, `ii-field__hint`, `ii-input`, `ii-select`, `ii-textarea`, `ii-field__error`, the `ii-notice` summary). Route each Topic (quote, safety, subcontracting, careers, general) to its inbox. Keep the Topic and service keys so prefill links keep working |
 | Careers reads `public/data/jobs.json` (sample roles) | The Paylocity plugin's markup styled with the `ii-job*` classes, or a server-side proxy of the company's Recruiting feed (it is authenticated: never call it from the browser). Both Paylocity links already point at the company board (company ID `802e9282-c5f6-40f7-b714-1a60137ba986`). Remove the sample note |
 | "Client to provide" chips (`ii-pending`) | Real content. They are counted by page in `tasks/client-review-note.md` |
-| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, drill rig, finished restoration, training, leadership portraits |
+| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits |
 | `noindex` on every page, `X-Robots-Tag` and the 404 rules for `/concepts` and `/brandkit` in `netlify.toml` | Your indexing and hosting setup. The concept prototypes, brand boards and `/reference/` are not part of the site |
 | `public/sitemap.xml` (static URL list) | WordPress's generated sitemap |
 | `src/img/favicon/` (cropped from the vector logo) | The WordPress Site Icon, until the client supplies a compact mark |
@@ -69,7 +69,7 @@ Suggested editable content, whatever the builder:
 
 | Content | Fields | Used on |
 |---|---|---|
-| Service lines (5) | Name, anchor, icon, short description, scope list, method, typical scope, equipment, photo | Home bento and sheet, Services sections, quote form services |
+| Service lines (5) | Name, anchor, icon, short description, scope list, photo | Home bento and sheet, Services sections and route diagram, About "What we build", quote form services |
 | Coverage | Per state: status (office, licensed, expansion); headquarters city, address and map link (shared with Headquarters); company phone and email | Home `#footprint`, Services `#coverage` (tile map and its state lists must stay in sync) |
 | Safety record | EMR, TRIR, DART, OSHA recordables, reporting year; certification categories | Home teaser, Safety |
 | Leaders | Name, title, short bio, portrait | About |

@@ -14,7 +14,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 |---|---|---|
 | S1 | Seven pages live at clean URLs: `/`, `/about/`, `/services/`, `/safety/`, `/careers/`, `/subcontractors/`, `/contact/` | `tests/website.test.mjs`, production build |
 | S2 | No site copy or link presents Integrity Infrastructure as part of Integrity Corps | test: no "Integrity Corps" text, no Integrity Traffic links, fleet photo with sister-company trucks not used |
-| S3 | Service copy says long-haul fiber construction and infrastructure brought to residential locations; never in-home installation | test: no "ISP installation"; Services page carries the route (scope) diagram |
+| S3 | Service copy covers the five outside plant to in-home service lines; in-home installation is stated only as Colorado, from 2027 | test: no "ISP installation"; Services page carries the route diagram |
 | S4 | A U.S. map shows licensed and expansion states, with a text equivalent | Services `#coverage` and Home `#footprint`; list of states per status in HTML |
 | S5 | Safety, certifications and diligence documents get a dedicated page and a Home teaser | Safety page sections 3 to 6 |
 | S6 | Careers is a dedicated landing page with a Paylocity integration point | JobList fed from a same-origin JSON stub; fallback link to the Paylocity board |
@@ -34,8 +34,8 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 6. **Corps separation.** Remove "An Integrity Corps company" everywhere, remove the Facebook link (it points to Integrity Traffic), drop the "Integrity Corps family" About section from the blueprint, and do not use `fleet-mountains.jpg` (it shows Integrity Traffic and Integrity Equipment Services trucks). About states the company is independent, with its own leadership, crews and offices, without naming the former parent.
    - **Logo**: the site uses the vector reversed lockup `src/img/logo/integrity-infrastructure-logo.svg`, which drops the "an integrity corps company" line (added 2026-10-19). The PNG lockups still carry the line and are not used on the site. Client to approve the vector lockup; `conduit-reel.jpg` still shows the old line on a crew shirt.
 7. **Service scope.** Two layers:
-   - *Where we build* (the route): Long-haul backbone, Middle mile, Neighborhood distribution, To the home. A fifth, muted node, "In-home installation: not our scope", makes the boundary explicit.
-   - *How we build it* (five service lines, the bento and the Services page sections): **Long-haul fiber construction** (`#long-haul`, new, lead tile), **Fiber splicing** (`#fiber-splicing`), **Boring** (`#boring`), **Aerial installations** (`#aerial-installation`), **Concrete and asphalt restoration** (`#restoration`).
+   - *Where we build* (the route): OSP network construction, Fiber network expansion, Fiber distribution networks, Fiber-to-the-home, then In-home installation as a planned stage ("Colorado, from 2027"). Oregon work stops at the home.
+   - *How we build it* (five service lines, the bento and the Services page sections): **OSP network construction** (`#osp-construction`, lead tile), **Fiber network expansion** (`#network-expansion`), **Fiber distribution networks** (`#fiber-distribution`), **Fiber-to-the-home** (`#fiber-to-the-home`), **In-home installation** (`#in-home`). Client request, December 2026.
    - "ISP installation" is retired: the live copy ("residential and commercial ISP installation") describes exactly the indoor work the client says it does not do. Old anchor `#isp-installation` is not kept.
    - Client to confirm: where the build stops (for example, drop to an exterior terminal).
 8. **Coverage map** is a tile-grid cartogram (one equal tile per state, postal code inside), not geographic paths: every state is legible at 375 px including the Northeast, no map data dependency, about 4 KB of HTML. Status per tile via `data-status="office|licensed|expansion"`; statuses are shown by fill **and** a glyph pattern plus legend, never by color alone. The visual grid is `aria-hidden`; the accessible content is a visible list of states per status beside it.
@@ -54,7 +54,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 - Skip link, island header (`ii-header--island`), veil drawer, footer: copied from `concepts/lit-fiber/index.html`, then:
   - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
   - nav and drawer links point to clean URLs; the current page's nav and drawer links carry `aria-current="page"`; the brand link goes to `/`.
-  - footer brand line: "Fiber and utility construction, from long-haul routes to residential locations." (no tagline, no Corps line).
+  - footer brand line: "Fiber and utility construction, from outside plant to the home." (no tagline, no Corps line).
   - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Headquarters (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
   - footer licenses row: "Contractor licenses" with one entry per license number (AZ 341515, CO 0855884L for Colorado Springs, ID 057944 and RCE-59481, NV 0094452, OR 231323, UT 12432151-5501, WA INTEGIL794M3). The Safety licensing card adds the classification.
 - `<main id="main" tabindex="-1">`. Inner pages open with the page header (`ii-page-header ii-page-header--lit`, which clears the island itself).
@@ -66,8 +66,8 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 Section stacks; component names in parentheses. Eyebrows at most one per three sections (`tools/check.mjs`). One H1 per page.
 
 ### Home `/`
-1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on long-haul plus residential reach. Actions: Contact us, Our services.
-2. Services (bento): five tiles, Long-haul first with photo and scope list. Section lead ends "We build to the home, never inside it."
+1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on outside plant plus fiber to the home. Actions: Contact us, Our services.
+2. Services (bento): five tiles, OSP construction first with photo and scope list. Section lead says in-home work starts in Colorado in 2027.
 3. Why partners choose Integrity (CardStack): Accurate billing, Quality execution, Straight answers (honest), Crews that grow.
 4. Safety teaser (SafetyRecord glass + checks + link to `/safety/`).
 5. Footprint `#footprint` (CoverageMap) + link to `/services/#coverage`.
@@ -88,9 +88,9 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 8. AudiencePaths + CTA band.
 
 ### Services `/services/`
-1. Page header: "From the long-haul route to the home."
+1. Page header: "Building the infrastructure that connects communities."
 2. The route (RouteDiagram, scope).
-3. Service lines (five sections with the anchors above; FeatureSplit alternating with spec rows: method, typical scope, equipment pending; PhotoSlot where no photo exists).
+3. Service lines (five sections with the anchors above; FeatureSplit alternating, scope checks and a "Contact us" link that preselects the service; PhotoSlot where no photo exists).
 4. Where we work `#coverage` (CoverageMap, full).
 5. CTA band.
 
@@ -165,4 +165,4 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 
 Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; leadership portraits; history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
 
-Also open (found in the pages): the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; equipment per service line; Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.
+Also open (found in the pages): the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; client verification of the 2027 in-home and network expansion copy;  Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.

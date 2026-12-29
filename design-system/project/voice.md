@@ -7,13 +7,13 @@ Integrity Infrastructure sounds like a foreman who respects your time: direct, s
 - **"Doing what's right when nobody is looking."**: the mantra. Always in quotes when quoted; on the website it is the About page title.
 - **Ways of BEING**: be generous, be accountable, be coachable, be safe, be caring, always be better. Keep BEING in capitals.
 - **Growing People. Connecting Possibilities.**: a working tagline until the client confirms the wording. It appears only as the Careers page headline and the About mission title. Never the footer line, never a Home hero.
-- Service names, in this order: Long-haul fiber construction, Fiber splicing, Boring, Aerial installations, Concrete and asphalt restoration.
-- Footer brand line: "Fiber and utility construction, from long-haul routes to residential locations."
+- Service names, in this order: OSP network construction, Fiber network expansion, Fiber distribution networks, Fiber-to-the-home, In-home installation.
+- Footer brand line: "Fiber and utility construction, from outside plant to the home."
 
 ## Rules
 
-- Lead with the work: "Underground utility installation with boring methods that limit disruption", not "We are passionate about infrastructure".
-- Say where the work stops: we build long-haul fiber and the infrastructure that reaches residential locations, "to the home, never inside it". Never write "ISP installation" or describe installing service inside homes.
+- Lead with the work: "Directional drilling, trenching and aerial placement for fiber networks", not "We are passionate about infrastructure".
+- Say where the work stops: in Oregon, at the home. In Colorado, in-home installation starts in 2027; never present it as available before then. Never write "ISP installation".
 - The company is independent, with its own leadership, crews and offices. Never use the old line "An Integrity Corps company", never name Integrity Corps, Integrity Traffic or Integrity Equipment Services, and never link to their profiles.
 - Short sentences. One idea each. Hero subtext stays at 20 words or fewer; section intros at 25.
 - Sentence case for headings and buttons in the copy itself. Work Light's capitals come from CSS, so the words stay readable when styles are off.
