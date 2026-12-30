@@ -65,7 +65,7 @@ test('every 404 link and asset is root-absolute and links resolve to website pag
     }
   }
   const links = tags(block(notFound, /<main[\s\S]*<\/main>/)).filter(tag => tag.name === 'a').map(tag => tag.attrs.href);
-  for (const href of ['/', '/contact/#quote', '/services/', '/safety/', '/about/', '/careers/', '/subcontractors/', '/contact/']) {
+  for (const href of ['/', '/services/', '/safety/', '/about/', '/careers/', '/subcontractors/', '/contact/']) {
     assert.ok(links.includes(href), `main links to ${href}`);
   }
 });

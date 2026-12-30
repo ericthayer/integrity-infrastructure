@@ -26,7 +26,7 @@ export interface ButtonProps {
   variant?: 'primary' | 'secondary' | 'ghost' | 'on-photo';
   size?: 'sm' | 'md' | 'lg';
   block?: boolean;
-  /** Verb first, one line, one label per intent: "Request a quote", "View open roles", "Start an inquiry". */
+  /** Verb first, one line, one label per intent: "Contact us", "View open roles", "Start an inquiry". */
   label: string;
   href?: string;
   /** Trailing icon uses class ii-icon--trail and nudges on hover. */
@@ -41,7 +41,7 @@ export interface ButtonProps {
   disabled?: boolean;
 }
 
-/** `<a class="ii-call" href="tel:+15035025339">` */
+/** `<a class="ii-call" href="tel:+15038585234">` */
 export interface CallLinkProps { label?: string; number: string; tel: string }
 
 /** `<span class="ii-tag">`; `ii-tag--accent` for the one highlighted tag. */
