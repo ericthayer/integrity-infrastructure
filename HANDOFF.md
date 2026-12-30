@@ -82,7 +82,7 @@ Suggested editable content, whatever the builder:
 - **WCAG 2.2 AA.** The current build has zero axe violations on all seven pages at 390 and 1280 px, with default and reduced motion. Keyboard: skip link, menu focus trap and Escape, no focus hidden under the island header. Statuses are never shown by color alone. Every animation stops under `prefers-reduced-motion`.
 - **Performance.** Inner pages load no GSAP and no three.js. The LCP image gets `fetchpriority="high"` and is never lazy; every image has `width` and `height`. Self-hosted fonts.
 - **Copy rules.** `design-system/project/voice.md`: no em or en dashes, one label per action ("Contact us", "Call (503) 858-5234", "View open roles", "Start an inquiry", "Request our safety packet"), no invented numbers.
-- **Separation from Integrity Corps.** No copy, link or image presents the company as part of Integrity Corps. `tests/website.test.mjs` encodes this and the other page rules; run it against any static export of the WordPress pages if you can.
+- **Separation from Integrity Corps.** No copy or link presents the company as part of Integrity Corps. Leader bios are the exception: they run the client's text as written, company names included. `tests/website.test.mjs` encodes this and the other page rules; run it against any static export of the WordPress pages if you can.
 
 ## Open items that affect the build
 
@@ -90,5 +90,4 @@ Suggested editable content, whatever the builder:
 
 
 - Client approval of the vector reversed lockup (no "an integrity corps company" line). A vector full-color lockup and a compact mark are still client inputs.
-- `conduit-reel.jpg` (Home, Services, Subcontractors) shows the old lockup line on a crew shirt; replace it when new photos arrive.
 - Where the build stops at the home, the tagline wording, and whether safety figures are published or shared only in the safety packet.

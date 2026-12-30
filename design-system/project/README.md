@@ -15,7 +15,7 @@ Integrity Infrastructure is an independent fiber and utility construction compan
 
 - Plain, direct and specific. Name the service, the place and the outcome: "Directional drilling, trenching and aerial placement for fiber networks."
 - Reuse the company's own words first: the mantra **"Doing what's right when nobody is looking"** and the six **Ways of BEING**: generous, accountable, coachable, safe, caring, always better. Keep BEING in capitals when it names the values. **Growing People. Connecting Possibilities.** is a working tagline, pending client confirmation: it appears only as the Careers headline and the About mission title, never in the footer or a Home hero.
-- The company is independent. Copy never presents it as part of another company or names a former parent or sister company, and the site links only to its own profiles (LinkedIn, Instagram).
+- The company is independent. Copy never presents it as part of another company or names a former parent or sister company, and the site links only to its own profiles (LinkedIn, Instagram). Leader bios are the exception: they run the client's text as written, company names included.
 - One label per intent, everywhere: **Contact us**, **Call (503) 858-5234**, **View open roles**, **Start an inquiry**, **Request our safety packet**. Buttons are verb first, sentence case in copy (Work Light sets them uppercase with CSS, not in the text).
 - No em dashes or en dashes in site copy; use a period, a comma or a colon. No invented numbers: metrics the client has not supplied render as `ii-pending` ("Client to provide"). Details in `voice.md`.
 

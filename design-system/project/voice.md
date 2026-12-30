@@ -14,7 +14,7 @@ Integrity Infrastructure sounds like a foreman who respects your time: direct, s
 
 - Lead with the work: "Directional drilling, trenching and aerial placement for fiber networks", not "We are passionate about infrastructure".
 - Say where the work stops: in Oregon, at the home. In Colorado, in-home installation starts in 2027; never present it as available before then. Never write "ISP installation".
-- The company is independent, with its own leadership, crews and offices. Never use the old line "An Integrity Corps company", never name Integrity Corps, Integrity Traffic or Integrity Equipment Services, and never link to their profiles.
+- The company is independent, with its own leadership, crews and offices. Never use the old line "An Integrity Corps company", never name Integrity Corps, Integrity Traffic or Integrity Equipment Services, and never link to their profiles. The one exception: leader bios run the client's text as written, company names included.
 - Short sentences. One idea each. Hero subtext stays at 20 words or fewer; section intros at 25.
 - Sentence case for headings and buttons in the copy itself. Work Light's capitals come from CSS, so the words stay readable when styles are off.
 - Numbers only when they are real and sourced. Anything the client has not confirmed renders as "Client to provide", never as a plausible guess.
