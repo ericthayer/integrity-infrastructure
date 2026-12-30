@@ -192,29 +192,6 @@ async function loadBehavior(file) {
   return import(`data:text/javascript;base64,${Buffer.from(bundle.outputFiles[0].text).toString('base64')}`);
 }
 
-test('topic fields are required only for the topics that need them', async () => {
-  const { topicFields } = await loadBehavior('topic-fields.ts');
-  const listeners = [];
-  const topic = { value: 'quote', addEventListener: (type, fn) => listeners.push(fn) };
-  const note = { hidden: true };
-  let changes = 0;
-  const location = { id: 'quote-location', required: true, getAttribute: () => 'quote', dispatchEvent: () => changes++ };
-  const form = {
-    dataset: {},
-    querySelector: selector => selector === 'select[name="topic"]' ? topic : selector.includes('quote-location') ? note : null,
-    querySelectorAll: () => [location],
-  };
-  assert.equal(topicFields({ querySelectorAll: () => [form] }), 1);
-  assert.equal(location.required, true, 'A quote needs the location');
-  assert.equal(changes, 0);
-  topic.value = 'careers';
-  listeners.forEach(fn => fn());
-  assert.equal(location.required, false, 'A careers question does not');
-  assert.equal(note.hidden, false, 'The label says (optional)');
-  assert.equal(changes, 1, 'The runtime is told so it can clear a stale error');
-  assert.equal(topicFields({ querySelectorAll: () => [form] }), 0, 'Forms are wired once');
-});
-
 test('the scene toggle pauses the scene it controls and reports its state', async () => {
   const { sceneToggle } = await loadBehavior('scene-toggle.ts');
   const attrs = new Set();
@@ -242,20 +219,18 @@ test('the scene toggle pauses the scene it controls and reports its state', asyn
   }
 });
 
-test('contact prefill links name real options, and topic-dependent fields fall back to required', () => {
+test('contact prefill links name real options, and the old #quote anchor still resolves', () => {
   const contact = tags(pages['contact/index.html']);
   const topics = new Set(contact.filter(tag => tag.name === 'option').map(tag => tag.attrs.value));
-  const services = new Set(contact.filter(tag => tag.attrs['data-ii-prefill-from'] === 'service').map(tag => tag.attrs['data-ii-key']));
   for (const [page, html] of Object.entries(pages)) {
     for (const { attrs } of tags(html).filter(tag => tag.name === 'a' && /^\/contact\/\?/.test(tag.attrs.href ?? ''))) {
       const params = new URLSearchParams(attrs.href.split('?')[1].split('#')[0]);
       if (params.has('topic')) assert.ok(topics.has(params.get('topic')), `${page}: unknown topic in ${attrs.href}`);
-      if (params.has('service')) assert.ok(services.has(params.get('service')), `${page}: unknown service in ${attrs.href}`);
+      assert.ok(!params.has('service'), `${page}: the general form has no service field (${attrs.href})`);
     }
   }
-  const dependent = contact.filter(tag => 'data-ii-required-for' in tag.attrs);
-  assert.ok(dependent.length > 0, 'Contact has topic-dependent fields');
-  for (const tag of dependent) assert.ok('required' in tag.attrs, `${tag.attrs.id}: stays required without JavaScript`);
+  const ids = new Set(contact.map(tag => tag.attrs.id));
+  assert.ok(ids.has('contact-form') && ids.has('quote'), 'Contact keeps both form anchors');
 });
 
 test('the working tagline appears only on Careers and About', () => {

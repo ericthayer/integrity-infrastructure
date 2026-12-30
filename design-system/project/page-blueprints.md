@@ -22,14 +22,14 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 
 - **For**: bid partners, utilities, carriers, builders and public agencies scoping work.
 - **Sections**: PageHeader ("Building the infrastructure that connects communities.") → where we build `#route` (RouteDiagram: the five stages, in-home tagged "Colorado, from 2027") → one section per service line with anchors `#osp-construction`, `#network-expansion`, `#fiber-distribution`, `#fiber-to-the-home`, `#in-home` (FeatureSplit alternating with scope checks; PhotoSlot where no photo exists) → CTABand.
-- **Primary action**: Contact us (`/contact/?service=<anchor>#quote` preselects the service).
+- **Primary action**: Contact us (service links open `/contact/?topic=project#contact-form`).
 - **Client inputs**: verification of the 2027 in-home and network expansion copy; expansion states; photos of distribution, home drop and in-home work (the shot list).
 
 ## Safety `/safety/`
 
 - **For**: contract and bid partners who ask for the safety record first; also crews and PE buyers.
 - **Sections**: PageHeader ("Safety is our top priority.") → commitment statement (leadership sign-off pending) → safety record `#record` (SafetyRecord: EMR, TRIR, DART with the reporting year) → certifications and prequalification `#certifications` (plate cells by category) → field practices `#practices` (checks: job hazard analysis, stop-work authority, 811 locates before any dig, traffic control) → safety packet `#safety-packet` (document list, Notice, "Request our safety packet") → CTABand.
-- **Primary action**: Request our safety packet (`/contact/?topic=safety#quote`).
+- **Primary action**: Request our safety packet (`/contact/?topic=safety#contact-form`).
 - **Client inputs**: current EMR, TRIR and DART rates with the year; certifications and prequalification memberships; insurance minimums; whether to publish the numbers or share on request.
 
 ## Careers `/careers/`
@@ -49,8 +49,8 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 
 ## Contact `/contact/`
 
-- **For**: anyone ready to talk; the quote form lives here.
-- **Sections**: PageHeader → headquarters `#offices` (Sherwood, OR and Centennial, CO with map links) → contact methods (CallLink, email, emergency repair Notice with the after-hours line pending) → QuoteForm at `#quote` with a Topic select first (Request a quote, Safety documents, Subcontracting, Careers, General question), preset from `?topic=` and `?service=` → FAQ `#faq`.
+- **For**: anyone ready to talk; the contact form lives here.
+- **Sections**: PageHeader → headquarters `#offices` (Sherwood, OR and Centennial, CO with map links) → contact methods (CallLink, email, emergency repair Notice with the after-hours line pending) → contact form at `#contact-form` with a Topic select first (General question, Project inquiry, Safety packet, Careers, Subcontracting), preset from `?topic=` → FAQ `#faq`.
 - **Primary action**: Contact us.
 - **Client inputs**: which inbox each topic routes to; office hours; whether there is an after-hours emergency line.
 
@@ -59,7 +59,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 | Live URL | New URL |
 | --- | --- |
 | `/` | `/` |
-| `/index.php/get-a-quote/` | `/contact/#quote` |
+| `/index.php/get-a-quote/` | `/contact/#contact-form` |
 | Careers link to `integrity-infrastructure.careerplug.com` | `/careers/` |
 
 ## Open items for the client
@@ -69,4 +69,4 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 - The shot list: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits, and a fleet photo of the company's own trucks.
 - Approval of the working tagline "Growing People. Connecting Possibilities.".
 - Social profiles: the website links LinkedIn and Instagram only. The live site's Facebook icon pointed to another company's page and is removed.
-- Which WordPress theme or page builder will carry the site, and which form plugin will carry the two forms (quote with topics, subcontractor inquiry).
+- Which WordPress theme or page builder will carry the site, and which form plugin will carry the two forms (contact with topics, subcontractor inquiry).

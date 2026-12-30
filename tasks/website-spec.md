@@ -27,7 +27,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 ## 2. Decisions (opinionated, flagged where the client must confirm)
 
 1. **URLs and files.** Pages are authored at `index.html`, `about/index.html`, `services/index.html`, `safety/index.html`, `careers/index.html`, `subcontractors/index.html`, `contact/index.html`. Root `/` becomes Home (it no longer redirects); the concept hub stays at `/concepts/`, boards at `/brandkit/`, the original site at `/reference/`. Slugs match the WordPress page slugs in `design-system/project/page-blueprints.md`.
-2. **Links** are root-absolute (`/services/`, `/contact/#quote`). Assets are root-absolute (`/src/img/...`); Vite rewrites them to hashed `/assets/` URLs.
+2. **Links** are root-absolute (`/services/`, `/contact/#contact-form`). Assets are root-absolute (`/src/img/...`); Vite rewrites them to hashed `/assets/` URLs.
 3. **One theme**: `<html lang="en" data-theme="lit-fiber">` on every page. No concept bar on website pages.
 4. **One entry**: `<script type="module" src="/src/website.ts">`. It imports the same shared runtime modules as `main.ts` (not `main.ts` itself, so each page ships one entry script), the site CSS layer and the website behaviors. Concept pages keep `main.ts` and are not touched.
 5. **Motion budget.** Home keeps the full Lit Fiber stack (scene, word masks, magnetic pills, card stack, values rail, service sheet). Inner pages are GSAP-free and three.js-free: no `data-ii-words`, `data-ii-magnetic`, `data-ii-stack`, `data-ii-rail`, `data-ii-scene`. They use CSS reveals (`data-ii-reveal`), glass shells, pointer glow and cross-document view transitions only.
@@ -44,7 +44,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 10. **Tagline.** "Growing People. Connecting Possibilities." appears on Careers (page title) and About (mission section) only; not in the footer or on Home. Working copy until Bradley confirms with Jeff.
 11. **Brand pillars to copy.** Mission-oriented, top-quality execution, honest, professional, integrity. Differentiators, in this order: accurate billing, quality execution, investment in people. The Home card stack carries them.
 12. **Pending data** never gets a plausible guess: `ii-pending` "Client to provide". Applies to metrics, license numbers, licensed states, leadership, history, benefits, insurance minimums.
-13. **Forms** (Contact quote, Subcontractor inquiry) submit through Netlify Forms on the review deploy (`data-netlify`, honeypot, `src/behaviors/netlify-forms.ts`); the concept pages and design-system previews keep demo mode (`data-ii-demo`). The production WordPress build replaces this with the chosen form plugin. Submissions reach people only after notifications are set per form in the Netlify UI. Contact preselects its topic and service from the URL (`/contact/?topic=safety#quote`, `?service=boring`).
+13. **Forms** (Contact, Subcontractor inquiry) submit through Netlify Forms on the review deploy (`data-netlify`, honeypot, `src/behaviors/netlify-forms.ts`); the concept pages and design-system previews keep demo mode (`data-ii-demo`). The production WordPress build replaces this with the chosen form plugin. Submissions reach people only after notifications are set per form in the Netlify UI. Contact preselects its topic and service from the URL (`/contact/?topic=safety#quote`, `?service=boring`).
 14. **Staging.** All pages keep `<meta name="robots" content="noindex">`. BugHerd is added through Netlify snippet injection (site settings), not in source.
 15. **Platform and handoff.** Production is WordPress; the theme or builder is open. Deliver static HTML, CSS and TypeScript that any WordPress approach can reuse: flat `ii-` classes, CSS custom properties, `data-ii-*` behavior hooks, no builder-specific markup. The developers own WordPress setup, hosting and deployment config, the form plugin, Paylocity, photography and content entry, indexing and redirects. `netlify.toml` (forms, 404 rules, headers) is review scaffolding and is left for them. The design-system export (`npm run build:ds`) covers the shared components only; `design-system/project/oxygen-handoff.md` is reference for one possible builder.
 16. **Pattern.** Follow the repo's established progressive-enhancement architecture: semantic `ii-` classes, `data-ii-*` hooks, typed ES modules in `src/behaviors/`. New components get their own CSS file under `src/css/site/` (no edits to existing component rules), each file under 300 lines.
@@ -102,7 +102,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 3. Safety record (SafetyRecord: EMR, TRIR, DART, with the reporting year; pending).
 4. Certifications and prequalification (plate cells by category; pending).
 5. Field practices (checks: job hazard analysis, stop-work authority, 811 locates before any dig, traffic control).
-6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request our safety packet" to `/contact/?topic=safety#quote`).
+6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request our safety packet" to `/contact/?topic=safety#contact-form`).
 7. CTA band.
 
 ### Careers `/careers/`
@@ -126,7 +126,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 1. Page header.
 2. Headquarters `#offices` (two cards, map links), directly under the header.
 3. Contact methods (CallLink, email, emergency Notice with after-hours line pending).
-4. Quote form `#quote` (QuoteForm with Topic select: Quote, Safety documents, Subcontracting, Careers, General; URL prefill).
+4. Contact form `#contact-form` (Topic select: General question, Project inquiry, Safety packet, Careers, Subcontracting; Name, Company, Email, Phone (optional), Message; URL prefill).
 5. FAQ.
 
 ## 5. New components (v1)
