@@ -55,7 +55,7 @@ Integrity Infrastructure is an independent fiber and utility construction compan
 
 - Use the company's own photography. Six shoot photos ship in `assets/Photography`, and five are in use: `fleet-mountains.jpg` is retired because it shows other companies' trucks; each concept grades them through `--media-filter` (Work Light dark and contrasty, As-Built cool and slightly desaturated, Crew warm and close, Lit Fiber cool, desaturated and contrasty, night work first).
 - Never stock photos of generic workers, never AI imagery, never text or pills over a photo. Captions go below the image.
-- A shot that does not exist yet is an `ii-slot` ("Photo needed" plus a one-line brief) sized like the photo it replaces. The slots are the client shot list: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits.
+- A shot that does not exist yet is an `ii-slot` ("Photo needed" plus a one-line brief) sized like the photo it replaces. The slots are the client shot list: aerial bucket truck, finished home drop, in-home terminal install, training, Jacob Bush's portrait.
 - Every meaningful image has alt text that says what the crew is doing; decorative crops use `alt=""`.
 
 ## Logo

@@ -66,7 +66,7 @@ Plan, tool table, browser status and the WordPress steps (form plugin attributes
 | Forms post to Netlify Forms (`data-netlify`, honeypot, `netlify-forms.ts`) | The chosen form plugin, mapped to the field classes (`ii-field`, `ii-field__label`, `ii-field__hint`, `ii-input`, `ii-select`, `ii-textarea`, `ii-field__error`, the `ii-notice` summary). Route each Topic (general, project, safety, careers, subcontracting) to its inbox. Keep the Topic values so prefill links keep working |
 | Careers reads `public/data/jobs.json` (sample roles) | The Paylocity plugin's markup styled with the `ii-job*` classes, or a server-side proxy of the company's Recruiting feed (it is authenticated: never call it from the browser). Both Paylocity links already point at the company board (company ID `802e9282-c5f6-40f7-b714-1a60137ba986`). Remove the sample note |
 | "Client to provide" chips (`ii-pending`) | Real content. They are counted by page in `tasks/client-review-note.md` |
-| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits |
+| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, finished home drop, in-home terminal install, training, Jacob Bush's portrait |
 | `noindex` on every page, `X-Robots-Tag` and the 404 rules for `/concepts` and `/brandkit` in `netlify.toml` | Your indexing and hosting setup. The concept prototypes, brand boards and `/reference/` are not part of the site |
 | `public/sitemap.xml` (static URL list) | WordPress's generated sitemap |
 | `src/img/favicon/` (cropped from the vector logo) | The WordPress Site Icon, until the client supplies a compact mark |

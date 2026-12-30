@@ -51,7 +51,7 @@ Look at `concepts/lit-fiber/index.html` (Home) for production markup, and `src/d
 | Checks list | `ul.ii-checks` with an icon per `li` |
 | Benefits | `ul.ii-benefits` > `li.ii-benefit` (icon + text) |
 | Timeline / steps | `ol.ii-timeline` > `li.ii-timeline__item` (`.ii-timeline__year` for the step label) |
-| Leaders | `ul.ii-leaders` > `li.ii-leader` (`.ii-slot` portrait, `.ii-leader__name`, `.ii-leader__role`) |
+| Leaders | `ul.ii-leaders` > `li.ii-leader` (`.ii-media` portrait or `.ii-slot`, `.ii-leader__name`, `.ii-leader__role`) |
 | Missing photo | `.ii-slot` with `.ii-slot__label` "Photo needed" and `.ii-slot__brief` |
 | Tags | `.ii-tag` list (see `src/ds/components/Tag/preview.html`) |
 | Notice | `.ii-notice.ii-notice--info` (see Notice preview) |

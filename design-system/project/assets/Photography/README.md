@@ -9,4 +9,4 @@ The company's own shoot, exported at 2000 to 2400px wide (JPEG, quality 78). The
 - `conduit-reel.jpg`: crew member in a branded hi-vis shirt beside a reel of orange conduit. Long-haul and underground. The shirt shows the old "an integrity corps company" logo line; the photo is approved for use (December 2026).
 - `fleet-mountains.jpg`: **retired.** It shows sister-company trucks next to the Integrity Infrastructure truck, which contradicts the company's independence. Kept only for the archived concept pages; never use it on the website.
 
-Missing shots (use PhotoSlot until supplied): aerial bucket truck on a run, directional drill rig, finished concrete or asphalt restoration, training, leadership portraits.
+Missing shots (use PhotoSlot until supplied): aerial bucket truck on a run, directional drill rig, finished concrete or asphalt restoration, training, Jacob Bush's portrait.

@@ -83,7 +83,7 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 3. Company at a glance (SpecPlate): ownership, headquarters, licensed states, founded (2020), safety record, services. No crew size (client removed it).
 4. History (Timeline): founding (2020), Colorado headquarters, becomes an independent company; the last two years pending.
 5. Ways of BEING (static glass grid; no GSAP).
-6. Leadership (LeaderCard x3 with name, role and bio; PhotoSlot portraits until named headshots arrive).
+6. Leadership (LeaderCard x3 with name, role and bio; portraits for Geoff Barrios and Bradley Eigenberg, a PhotoSlot until Jacob Bush sends theirs).
 7. Headquarters `#offices` (two cards with map links).
 8. AudiencePaths + CTA band.
 
@@ -163,6 +163,6 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 
 ## 9. Client inputs (open)
 
-Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; named leadership portraits (three); history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
+Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; Jacob Bush's portrait; history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
 
 Also open (found in the pages): the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; client verification of the 2027 in-home and network expansion copy;  Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.
