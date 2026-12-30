@@ -135,7 +135,9 @@ test('copy reflects the separation from Integrity Corps and the real service sco
   for (const [page, html] of Object.entries(pages)) {
     const text = visibleText(html);
     // Markup too, so alt text, labels and metadata are covered; comments may document the rule.
-    assert.doesNotMatch(withoutComments(html), /integrity corps|integrity traffic|integrity equipment/i, `${page}: names a sister company`);
+    // Leader bios run the client's own text, which names past employers, sister companies included.
+    const siteCopy = withoutComments(html).replace(/<p class="ii-leader__bio">[^<]*<\/p>/g, '');
+    assert.doesNotMatch(siteCopy, /integrity corps|integrity traffic|integrity equipment/i, `${page}: names a sister company`);
     assert.doesNotMatch(html, /facebook\.com\/IntegrityTraffic/i, `${page}: Facebook link belongs to Integrity Traffic`);
     assert.doesNotMatch(text, /ISP installation/i, `${page}: ISP installation is retired`);
     assert.doesNotMatch(text, /[–—]/, `${page}: em or en dash`);
@@ -144,6 +146,25 @@ test('copy reflects the separation from Integrity Corps and the real service sco
   assert.ok(/class="ii-route"/.test(pages['services/index.html']), 'Services shows the route (scope) diagram');
   for (const page of ['index.html', 'services/index.html']) {
     assert.ok(/class="ii-coverage"/.test(pages[page]), `${page}: shows the coverage map`);
+  }
+});
+
+test('button labels use Title Case', () => {
+  const small = /^(?:a|an|the|and|or|for|to|of|on|in|at|by|with)$/;
+  for (const [page, html] of Object.entries(pages)) {
+    let count = 0;
+    for (const [, , attrs, body] of withoutComments(html).matchAll(/<(a|button)\b([^>]*)>([\s\S]*?)<\/\1\s*>/g)) {
+      if (!/class="[^"]*\b(?:ii-btn|ii-scene-toggle)\b/.test(attrs)) continue;
+      const label = body
+        .replace(/<svg[\s\S]*?<\/svg\s*>/g, '')
+        .replace(/<span class="ii-visually-hidden">[\s\S]*?<\/span\s*>/g, '')
+        .replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      count += 1;
+      (label.match(/[A-Za-z][A-Za-z']*/g) ?? []).forEach((word, i) => {
+        assert.ok(/^[A-Z]/.test(word) || (i > 0 && small.test(word)), `${page}: "${label}" is not in Title Case`);
+      });
+    }
+    assert.ok(count > 0, `${page}: has buttons to check`);
   }
 });
 

@@ -20,7 +20,7 @@ This is a first pass of the new Integrity Infrastructure website in the Lit Fibe
 
 **Do not judge these yet**
 
-- Photos. We have five photos from the crew's shoot, and they repeat across pages. Boxes marked "Photo needed" hold the places for new ones: 3 on Services and 4 leadership portraits on About.
+- Photos. We have five photos from the crew's shoot, and they repeat across pages. Boxes marked "Photo needed" hold the places for new ones: 3 on Services and 1 leadership portrait on About (Jacob Bush).
 - Job listings. The three roles on Careers are samples, labeled "(sample)". They are not real openings.
 - Empty fields. Anything we do not know yet reads "Client to provide". We never guess. There are 71 of these marks across the site. Section 4 lists them by item and page.
 - Forms. The Contact and Subcontractors forms are set up to send submissions to the review site. Confirm with us before relying on them. Where submissions are delivered is not set yet.
@@ -29,7 +29,7 @@ This is a first pass of the new Integrity Infrastructure website in the Lit Fibe
 
 ## 3. Decisions we need from you
 
-1. **Logo.** The site now uses a light-on-dark vector version of the logo without the third line, "an integrity corps company", so the logo supports the message that Integrity Infrastructure is independent. Please approve this version. The line still shows, small, on the shirt of the crew member beside the conduit reel. That photo is used on Home, Services and Subcontractors. We suggest replacing it when new crew photos arrive.
+1. **Logo.** The site now uses a light-on-dark vector version of the logo without the third line, "an integrity corps company", so the logo supports the message that Integrity Infrastructure is independent. Please approve this version. The line still shows, small, on the shirt of the crew member beside the conduit reel. That photo is used on Home, Services and Subcontractors. That photo stays.
 2. **Tagline wording.** "Growing People. Connecting Possibilities." is the headline on Careers and the mission title on About. It is working copy until Bradley confirms it with Jeff. We recommend keeping it on those two pages only, not on Home or in the footer.
 3. **Work inside the home (updated December 2026).** The site now says work stops at the home in Oregon, and that in-home installation starts in Colorado in 2027. Please verify the in-home and network expansion copy before launch, or we keep it off the live site.
 4. **Hiring steps on Careers.** The page shows five steps: apply on Paylocity, phone screen, meet the crew lead, offer, safety orientation. We drafted them and marked them for your confirmation. We recommend replacing them with your real steps. If a step is not fixed, show fewer steps rather than promise one.
@@ -53,7 +53,7 @@ Founding year (2020), headquarters, licensed states and license numbers, leaders
 | Licensed states, expansion states and license numbers | Fills the U.S. map and the footer license line | Footer on all 7 pages. Also Home (2), About (2), Services (2), Safety (1), Contact (1) | Client |
 | Safety record: EMR, TRIR, DART, OSHA recordables and the reporting year | Bid partners and diligence reviewers ask for these first | Safety (5), Home (4) | Client |
 | Certifications and prequalification: crew certifications, prequalification memberships, insurance, written safety program | Shows the safety program is real and current | Safety (4), Home (certifications, 1) | Client |
-| Leadership: names, titles and portraits, plus the name that signs the safety commitment | A named team is the first sign of a real company | About (4 people: name, title, portrait), Safety (1) | Client |
+| The name that signs the safety commitment (leadership names, titles and bios received December 2026) | A named team is the first sign of a real company | Safety (1) | Client |
 | Founding year, headquarters and history milestone years | Gives the company a track record | About (5) | Client |
 | Review quotes from partners, with permission | Third-party proof carries the integrity message | Home (2 empty slots beside the Google review) | Client |
 
@@ -79,7 +79,7 @@ Founding year (2020), headquarters, licensed states and license numbers, leaders
 | Item | Why it matters | Page(s) | Owner |
 |---|---|---|---|
 | Photos: aerial bucket truck, drill rig, finished restoration, training | Replaces the photo boxes and repeated images | Services (3 boxes: drill rig, bucket truck, restoration). Training: no box yet | Client |
-| Leadership portraits (4:5, natural light, on site or in the yard) | Puts faces on the team | About (4 boxes) | Client |
+| Jacob Bush's portrait (4:5, natural light, on site or in the yard) | Completes the leadership team | About (1 box) | Client |
 | Compact logo mark, and a vector full-color logo | The browser tab uses a crop of the logo until a compact mark exists | All 7 pages | Client |
 | Approval of the light-on-dark vector logo | It drops the "an integrity corps company" line | All 7 pages (header and footer) | Client |
 | Master orange value (#E87722 or #F27C25) | One brand color, used everywhere | All 7 pages | Client |

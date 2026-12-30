@@ -19,8 +19,8 @@ Never edit the skip link, header, drawer or footer on one page only: they must s
 - One `h1` per page (the page header). Section titles `h2.ii-h2`, cards `h3`. No skipped levels. Every `<section>` has `aria-labelledby` pointing to its heading (or `aria-label`).
 - Eyebrows (`ii-eyebrow`): at most one per three `<section>`s on the page.
 - Links are root-absolute (`/services/#in-home`, `/contact/?topic=safety#contact-form`) and only to anchors in the contract below.
-- Copy: `design-system/project/voice.md`. Sentence case, short sentences, no em or en dashes, no filler words, no invented numbers, names, dates or certifications; unknowns are `<span class="ii-pending">Client to provide</span>`. One label per intent: **Request a quote**, **Call (503) 502-5339**, **View open roles**, **Start an inquiry**, **Request our safety packet**.
-- Never mention Integrity Corps, Integrity Traffic or Integrity Equipment Services; never use `fleet-mountains.jpg`; never say "ISP installation". The company builds fiber networks from outside plant to the home. Installation inside the home is stated only as Colorado, starting 2027.
+- Copy: `design-system/project/voice.md`. Title Case on buttons, sentence case everywhere else, short sentences, no em or en dashes, no filler words, no invented numbers, names, dates or certifications; unknowns are `<span class="ii-pending">Client to provide</span>`. One label per intent: **Contact Us**, **Call (503) 858-5234**, **View Open Roles**, **Start an Inquiry**, **Request Our Safety Packet**.
+- Never mention Integrity Corps, Integrity Traffic or Integrity Equipment Services; never use `fleet-mountains.jpg`; never say "ISP installation". Leader bios are the exception on names: they run the client's text as written. The company builds fiber networks from outside plant to the home. Installation inside the home is stated only as Colorado, starting 2027.
 - "Growing People. Connecting Possibilities." appears only on Careers (page title) and About (mission section).
 
 ## Anchor contract
@@ -51,7 +51,7 @@ Look at `concepts/lit-fiber/index.html` (Home) for production markup, and `src/d
 | Checks list | `ul.ii-checks` with an icon per `li` |
 | Benefits | `ul.ii-benefits` > `li.ii-benefit` (icon + text) |
 | Timeline / steps | `ol.ii-timeline` > `li.ii-timeline__item` (`.ii-timeline__year` for the step label) |
-| Leaders | `ul.ii-leaders` > `li.ii-leader` (`.ii-slot` portrait, `.ii-leader__name`, `.ii-leader__role`) |
+| Leaders | `ul.ii-leaders` > `li.ii-leader` (`.ii-media` portrait or `.ii-slot`, `.ii-leader__name`, `.ii-leader__role`) |
 | Missing photo | `.ii-slot` with `.ii-slot__label` "Photo needed" and `.ii-slot__brief` |
 | Tags | `.ii-tag` list (see `src/ds/components/Tag/preview.html`) |
 | Notice | `.ii-notice.ii-notice--info` (see Notice preview) |

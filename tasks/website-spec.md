@@ -13,7 +13,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 | # | Criterion | How it is checked |
 |---|---|---|
 | S1 | Seven pages live at clean URLs: `/`, `/about/`, `/services/`, `/safety/`, `/careers/`, `/subcontractors/`, `/contact/` | `tests/website.test.mjs`, production build |
-| S2 | No site copy or link presents Integrity Infrastructure as part of Integrity Corps | test: no "Integrity Corps" text, no Integrity Traffic links, fleet photo with sister-company trucks not used |
+| S2 | No site copy or link presents Integrity Infrastructure as part of Integrity Corps; leader bios may name companies as the client wrote them | test: no sister-company names outside leader bios, no Integrity Traffic links, fleet photo with sister-company trucks not used |
 | S3 | Service copy covers the five outside plant to in-home service lines; in-home installation is stated only as Colorado, from 2027 | test: no "ISP installation"; Services page carries the route diagram |
 | S4 | A U.S. map shows licensed and expansion states, with a text equivalent | Services `#coverage` and Home `#footprint`; list of states per status in HTML |
 | S5 | Safety, certifications and diligence documents get a dedicated page and a Home teaser | Safety page sections 3 to 6 |
@@ -31,8 +31,8 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 3. **One theme**: `<html lang="en" data-theme="lit-fiber">` on every page. No concept bar on website pages.
 4. **One entry**: `<script type="module" src="/src/website.ts">`. It imports the same shared runtime modules as `main.ts` (not `main.ts` itself, so each page ships one entry script), the site CSS layer and the website behaviors. Concept pages keep `main.ts` and are not touched.
 5. **Motion budget.** Home keeps the full Lit Fiber stack (scene, word masks, magnetic pills, card stack, values rail, service sheet). Inner pages are GSAP-free and three.js-free: no `data-ii-words`, `data-ii-magnetic`, `data-ii-stack`, `data-ii-rail`, `data-ii-scene`. They use CSS reveals (`data-ii-reveal`), glass shells, pointer glow and cross-document view transitions only.
-6. **Corps separation.** Remove "An Integrity Corps company" everywhere, remove the Facebook link (it points to Integrity Traffic), drop the "Integrity Corps family" About section from the blueprint, and do not use `fleet-mountains.jpg` (it shows Integrity Traffic and Integrity Equipment Services trucks). About states the company is independent, with its own leadership, crews and offices, without naming the former parent.
-   - **Logo**: the site uses the vector reversed lockup `src/img/logo/integrity-infrastructure-logo.svg`, which drops the "an integrity corps company" line (added 2026-10-19). The PNG lockups still carry the line and are not used on the site. Client to approve the vector lockup; `conduit-reel.jpg` still shows the old line on a crew shirt.
+6. **Corps separation.** Remove "An Integrity Corps company" everywhere, remove the Facebook link (it points to Integrity Traffic), drop the "Integrity Corps family" About section from the blueprint, and do not use `fleet-mountains.jpg` (it shows Integrity Traffic and Integrity Equipment Services trucks). About states the company is independent, with its own leadership, crews and offices, without naming the former parent. Leader bios run the client's text as written, company names included (client content, December 2026).
+   - **Logo**: the site uses the vector reversed lockup `src/img/logo/integrity-infrastructure-logo.svg`, which drops the "an integrity corps company" line (added 2026-10-19). The PNG lockups still carry the line and are not used on the site. Client to approve the vector lockup. The line was removed so the logo reads on the web; `conduit-reel.jpg`, which shows it on a crew shirt, stays.
 7. **Service scope.** Two layers:
    - *Where we build* (the route): OSP network construction, Fiber network expansion, Fiber distribution networks, Fiber-to-the-home, then In-home installation as a planned stage ("Colorado, from 2027"). Oregon work stops at the home.
    - *How we build it* (five service lines, the bento and the Services page sections): **OSP network construction** (`#osp-construction`, lead tile), **Fiber network expansion** (`#network-expansion`), **Fiber distribution networks** (`#fiber-distribution`), **Fiber-to-the-home** (`#fiber-to-the-home`), **In-home installation** (`#in-home`). Client request, December 2026.
@@ -52,7 +52,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 ## 3. Site shell (identical on every page)
 
 - Skip link, island header (`ii-header--island`), veil drawer, footer: copied from `concepts/lit-fiber/index.html`, then:
-  - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
+  - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact Us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
   - nav and drawer links point to clean URLs; the current page's nav and drawer links carry `aria-current="page"`; the brand link goes to `/`.
   - footer brand line: "Fiber and utility construction, from outside plant to the home." (no tagline, no Corps line).
   - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Headquarters (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
@@ -66,7 +66,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 Section stacks; component names in parentheses. Eyebrows at most one per three sections (`tools/check.mjs`). One H1 per page.
 
 ### Home `/`
-1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on outside plant plus fiber to the home. Actions: Contact us, Our services.
+1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on outside plant plus fiber to the home. Actions: Contact Us, Our Services.
 2. Services (bento): five tiles, OSP construction first with photo and scope list. Section lead says in-home work starts in Colorado in 2027.
 3. Why partners choose Integrity (CardStack): Accurate billing, Quality execution, Straight answers (honest), Crews that grow.
 4. Safety teaser (SafetyRecord glass + checks + link to `/safety/`).
@@ -83,7 +83,7 @@ Section stacks; component names in parentheses. Eyebrows at most one per three s
 3. Company at a glance (SpecPlate): ownership, headquarters, licensed states, founded (2020), safety record, services. No crew size (client removed it).
 4. History (Timeline): founding (2020), Colorado headquarters, becomes an independent company; the last two years pending.
 5. Ways of BEING (static glass grid; no GSAP).
-6. Leadership (LeaderCard x4, PhotoSlot portraits, pending names).
+6. Leadership (LeaderCard x3 with name, role and bio; portraits for Geoff Barrios and Bradley Eigenberg, a PhotoSlot until Jacob Bush sends theirs).
 7. Headquarters `#offices` (two cards with map links).
 8. AudiencePaths + CTA band.
 
@@ -102,7 +102,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 3. Safety record (SafetyRecord: EMR, TRIR, DART, with the reporting year; pending).
 4. Certifications and prequalification (plate cells by category; pending).
 5. Field practices (checks: job hazard analysis, stop-work authority, 811 locates before any dig, traffic control).
-6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request our safety packet" to `/contact/?topic=safety#contact-form`).
+6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request Our Safety Packet" to `/contact/?topic=safety#contact-form`).
 7. CTA band.
 
 ### Careers `/careers/`
@@ -112,7 +112,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 4. Open roles `#open-roles` (JobList, Paylocity).
 5. Hiring process (Timeline as steps; client to confirm).
 6. Crew voice (Testimonial slot, crew quote with permission, pending).
-7. FAQ + CTA band ("View open roles").
+7. FAQ + CTA band ("View Open Roles").
 
 ### Subcontractor Inquiry `/subcontractors/`
 1. Page header: "Partner with Integrity."
@@ -163,6 +163,6 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 
 ## 9. Client inputs (open)
 
-Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; leadership portraits; history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
+Expansion states; EMR, TRIR, DART and year; certifications and prequalification memberships; insurance minimums and required documents; Jacob Bush's portrait; history milestone years; Paylocity plugin and feed; benefits; additional reviews with permission; after-hours line; build demarcation at the home; approval of the tagline wording; approval of the vector reversed lockup, a vector full-color lockup and a compact mark; office addresses, phone and email after the separation; replacement for the fleet photo and for `conduit-reel.jpg`; master orange (#E87722 vs #F27C25).
 
 Also open (found in the pages): the safety commitment sign-off name; the safety packet contents; whether EMR, TRIR and DART are published or shared only in the packet; the trades the company subcontracts, inquiry review time and the five requirement values; client verification of the 2027 in-home and network expansion copy;  Careers answers on entry-level roles, training programs and CDL help; office hours and response times; which inbox each form Topic routes to.

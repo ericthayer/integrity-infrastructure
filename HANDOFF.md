@@ -54,7 +54,7 @@ Behaviors attach to `data-ii-*` attributes, so they work with markup rendered by
 | Forms post to Netlify Forms (`data-netlify`, honeypot, `netlify-forms.ts`) | The chosen form plugin, mapped to the field classes (`ii-field`, `ii-field__label`, `ii-field__hint`, `ii-input`, `ii-select`, `ii-textarea`, `ii-field__error`, the `ii-notice` summary). Route each Topic (general, project, safety, careers, subcontracting) to its inbox. Keep the Topic values so prefill links keep working |
 | Careers reads `public/data/jobs.json` (sample roles) | The Paylocity plugin's markup styled with the `ii-job*` classes, or a server-side proxy of the company's Recruiting feed (it is authenticated: never call it from the browser). Both Paylocity links already point at the company board (company ID `802e9282-c5f6-40f7-b714-1a60137ba986`). Remove the sample note |
 | "Client to provide" chips (`ii-pending`) | Real content. They are counted by page in `tasks/client-review-note.md` |
-| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits |
+| Photo slots (`ii-slot`, "Photo needed") | Client photography: aerial bucket truck, finished home drop, in-home terminal install, training, Jacob Bush's portrait |
 | `noindex` on every page, `X-Robots-Tag` and the 404 rules for `/concepts` and `/brandkit` in `netlify.toml` | Your indexing and hosting setup. The concept prototypes, brand boards and `/reference/` are not part of the site |
 | `public/sitemap.xml` (static URL list) | WordPress's generated sitemap |
 | `src/img/favicon/` (cropped from the vector logo) | The WordPress Site Icon, until the client supplies a compact mark |
@@ -71,7 +71,7 @@ Suggested editable content, whatever the builder:
 | Service lines (5) | Name, anchor, icon, short description, scope list, photo | Home bento and sheet, Services sections and route diagram, About "What we build" |
 | Coverage | Per state: status (office, licensed, expansion); headquarters city, address and map link (shared with Headquarters); company phone and email | Home `#footprint`, Services `#coverage` (tile map and its state lists must stay in sync) |
 | Safety record | EMR, TRIR, DART, OSHA recordables, reporting year; certification categories | Home teaser, Safety |
-| Leaders | Name, title, short bio, portrait | About |
+| Leaders (3) | Name, title, bio (`ii-leader__bio`), portrait | About |
 | Testimonials | Quote, name, source (for example "Google review"), permission confirmed | Home |
 | FAQ items | Question, answer, page | Home, Careers, Contact |
 | Headquarters | Label, address, map link | Footer, About, Contact, coverage map key |
@@ -81,8 +81,8 @@ Suggested editable content, whatever the builder:
 
 - **WCAG 2.2 AA.** The current build has zero axe violations on all seven pages at 390 and 1280 px, with default and reduced motion. Keyboard: skip link, menu focus trap and Escape, no focus hidden under the island header. Statuses are never shown by color alone. Every animation stops under `prefers-reduced-motion`.
 - **Performance.** Inner pages load no GSAP and no three.js. The LCP image gets `fetchpriority="high"` and is never lazy; every image has `width` and `height`. Self-hosted fonts.
-- **Copy rules.** `design-system/project/voice.md`: no em or en dashes, one label per action ("Contact us", "Call (503) 858-5234", "View open roles", "Start an inquiry", "Request our safety packet"), no invented numbers.
-- **Separation from Integrity Corps.** No copy, link or image presents the company as part of Integrity Corps. `tests/website.test.mjs` encodes this and the other page rules; run it against any static export of the WordPress pages if you can.
+- **Copy rules.** `design-system/project/voice.md`: no em or en dashes, one label per action ("Contact Us", "Call (503) 858-5234", "View Open Roles", "Start an Inquiry", "Request Our Safety Packet"), no invented numbers.
+- **Separation from Integrity Corps.** No copy or link presents the company as part of Integrity Corps. Leader bios are the exception: they run the client's text as written, company names included. `tests/website.test.mjs` encodes this and the other page rules; run it against any static export of the WordPress pages if you can.
 
 ## Open items that affect the build
 
@@ -90,5 +90,4 @@ Suggested editable content, whatever the builder:
 
 
 - Client approval of the vector reversed lockup (no "an integrity corps company" line). A vector full-color lockup and a compact mark are still client inputs.
-- `conduit-reel.jpg` (Home, Services, Subcontractors) shows the old lockup line on a crew shirt; replace it when new photos arrive.
 - Where the build stops at the home, the tagline wording, and whether safety figures are published or shared only in the safety packet.
