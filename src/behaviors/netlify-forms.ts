@@ -7,6 +7,8 @@
 // sends the form, then swaps in the [data-ii-success] notice next to the form, or shows
 // the [data-ii-submit-error] notice and keeps the form so nothing the visitor typed is lost.
 // A multipart form (file upload) is sent as FormData; any other form is URL-encoded.
+// When a WebMCP agent submitted the form, it is told whether the message was sent.
+import { isAgentSubmit } from './webmcp-host';
 
 function encodedBody(data: FormData): URLSearchParams {
   const body = new URLSearchParams();
@@ -65,7 +67,18 @@ export function netlifyForms(root: ParentNode = document): number {
         button.disabled = true;
         button.setAttribute('aria-busy', 'true');
       }
-      send(form).then(
+      const sent = send(form);
+      if (isAgentSubmit(event)) {
+        // The agent hears what the visitor sees: the text of the success or error notice.
+        const noticeText = (notice: HTMLElement | null, fallback: string): string =>
+          (notice?.textContent ?? '').replace(/\s+/g, ' ').trim() || fallback;
+        const notSent = (): { sent: false; message: string } => ({ sent: false, message: noticeText(failure, 'The message was not sent.') });
+        event.respondWith(sent.then(
+          response => (response.ok ? { sent: true, message: noticeText(success, 'The message was sent.') } : notSent()),
+          notSent,
+        ));
+      }
+      sent.then(
         response => {
           if (!response.ok) {
             fail(button, new Error(`Netlify answered ${response.status}`));
