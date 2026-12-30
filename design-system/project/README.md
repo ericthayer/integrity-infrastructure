@@ -1,4 +1,4 @@
-Integrity Infrastructure is an independent fiber and utility construction company with headquarters in Sherwood, Oregon and Centennial, Colorado. It builds long-haul fiber routes and the infrastructure that carries them to residential locations, in five service lines: long-haul fiber construction, fiber splicing, boring, aerial installations, and concrete and asphalt restoration. It builds to the home, never inside it. This system serves one site with seven pages (Home, About, Services, Safety, Careers, Subcontractor Inquiry, Contact). The client chose the **Lit Fiber** concept; Work Light, As-Built and Crew stay in the system as archived explorations that share the same brand core. Production is WordPress, and the theme or page builder is not decided yet, so every component is plain HTML with `ii-` classes and every value is a CSS custom property that any theme or builder can carry.
+Integrity Infrastructure is an independent fiber and utility construction company with headquarters in Sherwood, Oregon and Centennial, Colorado. It builds fiber networks from outside plant to the home, in five service lines: OSP network construction, fiber network expansion, fiber distribution networks, fiber-to-the-home, and in-home installation (Colorado, from 2027). It builds to the home, never inside it. This system serves one site with seven pages (Home, About, Services, Safety, Careers, Subcontractor Inquiry, Contact). The client chose the **Lit Fiber** concept; Work Light, As-Built and Crew stay in the system as archived explorations that share the same brand core. Production is WordPress, and the theme or page builder is not decided yet, so every component is plain HTML with `ii-` classes and every value is a CSS custom property that any theme or builder can carry.
 
 ## How the system is built
 
@@ -13,7 +13,7 @@ Integrity Infrastructure is an independent fiber and utility construction compan
 
 ## Voice and content
 
-- Plain, direct and specific. Name the service, the place and the outcome: "Underground utility installation with boring methods that limit disruption."
+- Plain, direct and specific. Name the service, the place and the outcome: "Directional drilling, trenching and aerial placement for fiber networks."
 - Reuse the company's own words first: the mantra **"Doing what's right when nobody is looking"** and the six **Ways of BEING**: generous, accountable, coachable, safe, caring, always better. Keep BEING in capitals when it names the values. **Growing People. Connecting Possibilities.** is a working tagline, pending client confirmation: it appears only as the Careers headline and the About mission title, never in the footer or a Home hero.
 - The company is independent. Copy never presents it as part of another company or names a former parent or sister company, and the site links only to its own profiles (LinkedIn, Instagram).
 - One label per intent, everywhere: **Contact us**, **Call (503) 858-5234**, **View open roles**, **Start an inquiry**, **Request our safety packet**. Buttons are verb first, sentence case in copy (Work Light sets them uppercase with CSS, not in the text).
@@ -55,7 +55,7 @@ Integrity Infrastructure is an independent fiber and utility construction compan
 
 - Use the company's own photography. Six shoot photos ship in `assets/Photography`, and five are in use: `fleet-mountains.jpg` is retired because it shows other companies' trucks; each concept grades them through `--media-filter` (Work Light dark and contrasty, As-Built cool and slightly desaturated, Crew warm and close, Lit Fiber cool, desaturated and contrasty, night work first).
 - Never stock photos of generic workers, never AI imagery, never text or pills over a photo. Captions go below the image.
-- A shot that does not exist yet is an `ii-slot` ("Photo needed" plus a one-line brief) sized like the photo it replaces. The slots are the client shot list: aerial bucket truck, drill rig, finished restoration, training, leadership portraits.
+- A shot that does not exist yet is an `ii-slot` ("Photo needed" plus a one-line brief) sized like the photo it replaces. The slots are the client shot list: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits.
 - Every meaningful image has alt text that says what the crew is doing; decorative crops use `alt=""`.
 
 ## Logo
@@ -66,7 +66,7 @@ Integrity Infrastructure is an independent fiber and utility construction compan
 
 ## Iconography
 
-- One family: Tabler outline, 1.5 stroke, `currentColor`, inlined as SVG (`<svg class="ii-icon" data-ii-icon="phone"></svg>`; the build or `IntegrityDS.hydrateIcons()` fills the paths). Service icons: `route` long-haul fiber construction, `plug-connected` fiber splicing, `backhoe` boring, `crane` aerial installations, `road` restoration. `building-broadcast-tower` is retired with the old in-home service line.
+- One family: Tabler outline, 1.5 stroke, `currentColor`, inlined as SVG (`<svg class="ii-icon" data-ii-icon="phone"></svg>`; the build or `IntegrityDS.hydrateIcons()` fills the paths). Service icons: `route` OSP construction, `network` expansion, `map-2` distribution, `map-pin` fiber-to-the-home, `home-signal` in-home. `building-broadcast-tower` is retired with the old in-home service line.
 - Icons are decorative (`aria-hidden`) unless they stand alone; a standalone icon button carries a visible or visually hidden label. No emoji.
 - The five 150px PNG service icons from the live site are archived in `assets/Icons-legacy` and retired.
 

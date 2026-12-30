@@ -18,9 +18,9 @@ Never edit the skip link, header, drawer or footer on one page only: they must s
 - Inner pages: no `data-ii-words`, `data-ii-magnetic`, `data-ii-stack`, `data-ii-rail` or `data-ii-scene` (they load GSAP or three.js). Use `data-ii-reveal` / `data-ii-reveal="stagger"`, `ii-shell` and `data-ii-glow`.
 - One `h1` per page (the page header). Section titles `h2.ii-h2`, cards `h3`. No skipped levels. Every `<section>` has `aria-labelledby` pointing to its heading (or `aria-label`).
 - Eyebrows (`ii-eyebrow`): at most one per three `<section>`s on the page.
-- Links are root-absolute (`/services/#boring`, `/contact/?topic=safety#quote`) and only to anchors in the contract below.
+- Links are root-absolute (`/services/#in-home`, `/contact/?topic=safety#quote`) and only to anchors in the contract below.
 - Copy: `design-system/project/voice.md`. Sentence case, short sentences, no em or en dashes, no filler words, no invented numbers, names, dates or certifications; unknowns are `<span class="ii-pending">Client to provide</span>`. One label per intent: **Request a quote**, **Call (503) 502-5339**, **View open roles**, **Start an inquiry**, **Request our safety packet**.
-- Never mention Integrity Corps, Integrity Traffic or Integrity Equipment Services; never use `fleet-mountains.jpg`; never say "ISP installation". The company builds long-haul fiber and the infrastructure that reaches residential locations; it does not install service inside homes.
+- Never mention Integrity Corps, Integrity Traffic or Integrity Equipment Services; never use `fleet-mountains.jpg`; never say "ISP installation". The company builds fiber networks from outside plant to the home. Installation inside the home is stated only as Colorado, starting 2027.
 - "Growing People. Connecting Possibilities." appears only on Careers (page title) and About (mission section).
 
 ## Anchor contract
@@ -28,14 +28,14 @@ Never edit the skip link, header, drawer or footer on one page only: they must s
 | Page | Anchors |
 |---|---|
 | `/` | `#services`, `#footprint` |
-| `/services/` | `#route`, `#long-haul`, `#fiber-splicing`, `#boring`, `#aerial-installation`, `#restoration`, `#coverage` |
+| `/services/` | `#route`, `#osp-construction`, `#network-expansion`, `#fiber-distribution`, `#fiber-to-the-home`, `#in-home`, `#coverage` |
 | `/safety/` | `#record`, `#certifications`, `#practices`, `#safety-packet` |
-| `/about/` | `#mission`, `#company`, `#history`, `#leadership`, `#offices` |
+| `/about/` | `#mission`, `#what-we-build`, `#company`, `#history`, `#leadership`, `#offices` |
 | `/careers/` | `#why`, `#roles`, `#open-roles`, `#hiring` |
 | `/subcontractors/` | `#trades`, `#requirements`, `#inquiry` |
 | `/contact/` | `#quote`, `#offices`, `#faq` |
 
-Contact prefill: `?topic=` one of `quote`, `safety`, `subcontracting`, `careers`, `general`; `?service=` one of `long-haul`, `fiber-splicing`, `boring`, `aerial-installation`, `restoration`.
+Contact prefill: `?topic=` one of `quote`, `safety`, `subcontracting`, `careers`, `general`; `?service=` one of `osp-construction`, `network-expansion`, `fiber-distribution`, `fiber-to-the-home`, `in-home`.
 
 ## Components to reuse
 

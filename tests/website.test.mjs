@@ -140,7 +140,7 @@ test('copy reflects the separation from Integrity Corps and the real service sco
     assert.doesNotMatch(text, /ISP installation/i, `${page}: ISP installation is retired`);
     assert.doesNotMatch(text, /[–—]/, `${page}: em or en dash`);
   }
-  assert.match(visibleText(pages['services/index.html']), /long-haul/i, 'Services names long-haul construction');
+  assert.match(visibleText(pages['services/index.html']), /outside plant/i, 'Services names outside plant construction');
   assert.ok(/class="ii-route"/.test(pages['services/index.html']), 'Services shows the route (scope) diagram');
   for (const page of ['index.html', 'services/index.html']) {
     assert.ok(/class="ii-coverage"/.test(pages[page]), `${page}: shows the coverage map`);

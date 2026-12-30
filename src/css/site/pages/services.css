@@ -127,63 +127,10 @@
   background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
-/* Spec row: method, typical scope, equipment and the next step, full width under the
-   split. Phones get one glass panel with hairline rows; two across from 640px, four
-   from 1024px. The next step cell carries the orange light. */
-.ii-services-spec {
-  --plate-gap: 0;
-  --plate-cell-bg: transparent;
-  --plate-cell-radius: 0;
-  margin-top: var(--space-8);
-  background: var(--glass-fill);
-  border: var(--card-border);
-  border-radius: var(--radius-xl);
-}
-.ii-services-spec .ii-plate__cell {
-  gap: var(--space-2);
-  padding: var(--space-4) var(--space-5);
-}
-.ii-services-spec .ii-plate__cell + .ii-plate__cell {
-  border-top: var(--rule);
-}
-.ii-services-spec .ii-plate__value {
-  font-size: var(--fs-body);
-  text-wrap: balance;
-}
-.ii-services-spec__action {
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
-}
-.ii-services-spec__action .ii-arrow-link {
-  margin-block: calc(var(--space-2) * -1);
-}
-@media (min-width: 640px) {
-  .ii-services-spec {
-    --plate-cols: 2;
-    --plate-gap: var(--space-2);
-    --plate-cell-bg: var(--glass-fill);
-    --plate-cell-radius: var(--radius-xl);
-    margin-top: var(--space-10);
-    background: transparent;
-    border: 0;
-    border-radius: var(--radius-card);
-  }
-  .ii-services-spec .ii-plate__cell {
-    padding: var(--space-5) var(--space-6);
-  }
-  .ii-services-spec .ii-plate__cell + .ii-plate__cell {
-    border-top: 0;
-  }
-  .ii-services-spec .ii-plate__value {
-    font-size: var(--fs-heading-sm);
-  }
-  .ii-services-spec__action {
-    --plate-cell-bg: color-mix(in srgb, var(--accent) 8%, transparent);
-  }
-}
-@media (min-width: 1024px) {
-  .ii-services-spec {
-    --plate-cols: 4;
-  }
+/* Each line ends in its own contact link, which preselects that service. */
+.ii-services-line__action {
+  justify-self: start;
+  align-self: flex-start;
 }
 
 /* ------------------------------------------------------------ coverage: confirm-coverage line */
