@@ -7,7 +7,7 @@
       "HiringDepartment": "Field Operations",
       "PublishedDate": "2026-09-12T00:00:00Z",
       "JobLocation": { "City": "Sherwood", "State": "OR" },
-      "ApplyUrl": "https://recruiting.paylocity.com/"
+      "ApplyUrl": "https://recruiting.paylocity.com/recruiting/jobs/All/802e9282-c5f6-40f7-b714-1a60137ba986/Integrity-Infrastructure"
     },
     {
       "JobId": "sample-2",
@@ -15,7 +15,7 @@
       "HiringDepartment": "Underground",
       "PublishedDate": "2026-09-05T00:00:00Z",
       "JobLocation": { "City": "Centennial", "State": "CO" },
-      "ApplyUrl": "https://recruiting.paylocity.com/"
+      "ApplyUrl": "https://recruiting.paylocity.com/recruiting/jobs/All/802e9282-c5f6-40f7-b714-1a60137ba986/Integrity-Infrastructure"
     },
     {
       "JobId": "sample-3",
@@ -23,7 +23,7 @@
       "HiringDepartment": "Aerial",
       "PublishedDate": "2026-08-28T00:00:00Z",
       "JobLocation": { "City": "Sherwood", "State": "OR" },
-      "ApplyUrl": "https://recruiting.paylocity.com/"
+      "ApplyUrl": "https://recruiting.paylocity.com/recruiting/jobs/All/802e9282-c5f6-40f7-b714-1a60137ba986/Integrity-Infrastructure"
     }
   ]
 }

@@ -85,7 +85,7 @@
 }
 
 /* ------------------------------------------------------------ certifications: glass cards
-   Five categories: three across, then two, on wide screens. */
+   Five categories: two across from 768px; Licensing, the longest, takes the full last row. */
 .ii-safety-certs {
   display: grid;
   gap: var(--space-5);
@@ -99,18 +99,6 @@
   }
   .ii-safety-cert:last-child {
     grid-column: 1 / -1;
-  }
-}
-@media (min-width: 1024px) {
-  .ii-safety-certs {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-  .ii-safety-cert {
-    grid-column: span 2;
-  }
-  .ii-safety-cert:nth-child(n + 4),
-  .ii-safety-cert:last-child {
-    grid-column: span 3;
   }
 }
 .ii-safety-cert {
@@ -135,6 +123,33 @@
 .ii-safety-cert__status {
   margin-top: auto;
   padding-top: var(--space-3);
+}
+
+/* Licensing card: one row per state, number first. */
+.ii-safety-licenses {
+  display: grid;
+  margin: 0;
+  font-size: var(--fs-body-sm);
+  font-variant-numeric: tabular-nums;
+}
+.ii-safety-licenses > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-top: var(--rule);
+}
+.ii-safety-licenses dt {
+  color: var(--text-muted);
+}
+.ii-safety-licenses dd {
+  margin: 0;
+}
+@media (min-width: 1024px) {
+  .ii-safety-licenses {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-10);
+  }
 }
 
 /* ------------------------------------------------------------ field practices: one column of rows */

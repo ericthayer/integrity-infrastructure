@@ -45,6 +45,16 @@ a:hover > .ii-media > picture > img,
 .ii-footer .ii-social {
   margin-top: var(--space-5);
 }
+/* License numbers wrap as whole entries under their label. */
+.ii-footer__licenses ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
 
 /* ------------------------------------------------------------ section rhythm helpers */
 /* Two-column intro + content (FAQ-style) for inner pages. */
