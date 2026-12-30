@@ -16,7 +16,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 - **For**: subcontractors, job seekers and PE buyers alike: who runs the company, how it works, where it is going.
 - **Sections**: PageHeader (the mantra as title; lead: an independent fiber and utility construction company, with dedicated leadership, experienced crews and local operations) → mission `#mission` (FeatureSplit, "Growing People. Connecting Possibilities.") → company at a glance `#company` (SpecPlate: ownership, headquarters, licensed states, founded, safety record, services) → history `#history` (Timeline: founding in 2020, the Colorado headquarters, an independent company; later years pending) → Ways of BEING (static grid, no GSAP) → leadership `#leadership` (three LeaderCards with bios and PhotoSlot portraits) → headquarters `#offices` → AudiencePaths → CTABand.
 - **Primary action**: Contact Us; secondary paths to Careers and Subcontractor Inquiry.
-- **Client inputs**: milestone years; leadership portraits.
+- **Client inputs**: milestone years; Jacob Bush's portrait.
 
 ## Services `/services/`
 
@@ -66,7 +66,7 @@ Site-wide: SiteHeader (island) and SiteFooter on every page; one label per inten
 
 - Master orange: the site CSS uses `#E87722`, the logo art `#F27C25`.
 - Logo: approval of the vector reversed lockup the website uses, a vector full-color lockup without the old third line, and a compact lockup for small sizes.
-- The shot list: aerial bucket truck, finished home drop, in-home terminal install, training, leadership portraits, and a fleet photo of the company's own trucks.
+- The shot list: aerial bucket truck, finished home drop, in-home terminal install, training, Jacob Bush's portrait, and a fleet photo of the company's own trucks.
 - Approval of the working tagline "Growing People. Connecting Possibilities.".
 - Social profiles: the website links LinkedIn and Instagram only. The live site's Facebook icon pointed to another company's page and is removed.
 - Which WordPress theme or page builder will carry the site, and which form plugin will carry the two forms (contact with topics, subcontractor inquiry).
