@@ -26,7 +26,7 @@ export interface ButtonProps {
   variant?: 'primary' | 'secondary' | 'ghost' | 'on-photo';
   size?: 'sm' | 'md' | 'lg';
   block?: boolean;
-  /** Verb first, one line, one label per intent: "Contact us", "View open roles", "Start an inquiry". */
+  /** Verb first, one line, one label per intent: "Contact Us", "View Open Roles", "Start an Inquiry". */
   label: string;
   href?: string;
   /** Trailing icon uses class ii-icon--trail and nudges on hover. */

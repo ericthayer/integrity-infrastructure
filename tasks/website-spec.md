@@ -52,7 +52,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 ## 3. Site shell (identical on every page)
 
 - Skip link, island header (`ii-header--island`), veil drawer, footer: copied from `concepts/lit-fiber/index.html`, then:
-  - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
+  - header and drawer: Services, Safety, About, Careers, Subcontractors, the phone number and a "Contact Us" pill to `/contact/`. There is no separate "Contact" nav item, so no two links go to the same page; the footer keeps "Contact".
   - nav and drawer links point to clean URLs; the current page's nav and drawer links carry `aria-current="page"`; the brand link goes to `/`.
   - footer brand line: "Fiber and utility construction, from outside plant to the home." (no tagline, no Corps line).
   - footer columns: Company (Services, Safety, About, Careers, Subcontractors, Contact), Headquarters (two addresses), Contact (phone, email), social (LinkedIn, Instagram).
@@ -66,7 +66,7 @@ Ship the Integrity Infrastructure website as seven real pages in the Lit Fiber c
 Section stacks; component names in parentheses. Eyebrows at most one per three sections (`tools/check.mjs`). One H1 per page.
 
 ### Home `/`
-1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on outside plant plus fiber to the home. Actions: Contact us, Our services.
+1. Hero (`ii-hero--scene`, FiberScene). H1 "Built to carry the signal." Lead (20 words max) on outside plant plus fiber to the home. Actions: Contact Us, Our Services.
 2. Services (bento): five tiles, OSP construction first with photo and scope list. Section lead says in-home work starts in Colorado in 2027.
 3. Why partners choose Integrity (CardStack): Accurate billing, Quality execution, Straight answers (honest), Crews that grow.
 4. Safety teaser (SafetyRecord glass + checks + link to `/safety/`).
@@ -102,7 +102,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 3. Safety record (SafetyRecord: EMR, TRIR, DART, with the reporting year; pending).
 4. Certifications and prequalification (plate cells by category; pending).
 5. Field practices (checks: job hazard analysis, stop-work authority, 811 locates before any dig, traffic control).
-6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request our safety packet" to `/contact/?topic=safety#contact-form`).
+6. Safety packet for bid and diligence reviews (list of documents, Notice, "Request Our Safety Packet" to `/contact/?topic=safety#contact-form`).
 7. CTA band.
 
 ### Careers `/careers/`
@@ -112,7 +112,7 @@ The client removed "How a project runs" and the scope FAQ (December 2026).
 4. Open roles `#open-roles` (JobList, Paylocity).
 5. Hiring process (Timeline as steps; client to confirm).
 6. Crew voice (Testimonial slot, crew quote with permission, pending).
-7. FAQ + CTA band ("View open roles").
+7. FAQ + CTA band ("View Open Roles").
 
 ### Subcontractor Inquiry `/subcontractors/`
 1. Page header: "Partner with Integrity."

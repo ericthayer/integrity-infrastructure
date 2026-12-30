@@ -149,6 +149,25 @@ test('copy reflects the separation from Integrity Corps and the real service sco
   }
 });
 
+test('button labels use Title Case', () => {
+  const small = /^(?:a|an|the|and|or|for|to|of|on|in|at|by|with)$/;
+  for (const [page, html] of Object.entries(pages)) {
+    let count = 0;
+    for (const [, , attrs, body] of withoutComments(html).matchAll(/<(a|button)\b([^>]*)>([\s\S]*?)<\/\1\s*>/g)) {
+      if (!/class="[^"]*\b(?:ii-btn|ii-scene-toggle)\b/.test(attrs)) continue;
+      const label = body
+        .replace(/<svg[\s\S]*?<\/svg\s*>/g, '')
+        .replace(/<span class="ii-visually-hidden">[\s\S]*?<\/span\s*>/g, '')
+        .replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      count += 1;
+      (label.match(/[A-Za-z][A-Za-z']*/g) ?? []).forEach((word, i) => {
+        assert.ok(/^[A-Z]/.test(word) || (i > 0 && small.test(word)), `${page}: "${label}" is not in Title Case`);
+      });
+    }
+    assert.ok(count > 0, `${page}: has buttons to check`);
+  }
+});
+
 test('inner pages stay free of GSAP and three.js hooks', () => {
   for (const [page, html] of Object.entries(pages)) {
     if (page === 'index.html') continue;
