@@ -46,6 +46,18 @@ Behaviors attach to `data-ii-*` attributes, so they work with markup rendered by
 | `data-ii-netlify`, `data-ii-submit-error` | `netlify-forms.ts` | Review deploy only: posts to Netlify Forms. Replace in WordPress |
 | `data-ii-jobs`, `data-src`, `data-ii-jobs-empty`, `data-ii-jobs-error` | `site.ts` | Renders a JSON job feed with loading, empty and error states |
 | `data-ii-year` | `site.ts` | Current year in the footer |
+| `toolname`, `tooldescription`, `toolparamdescription` on the Contact and Subcontractor forms | Browser (WebMCP), `site.ts`, `netlify-forms.ts` | The form is a tool a browser agent can fill in; the visitor still submits. An agent submit gets the field errors or the notice text back |
+| none (reads the footer, nav and job list) | `webmcp.ts`, `webmcp-host.ts` | Registers the site's WebMCP tools in browsers that support it. See below |
+
+## AI agents (WebMCP)
+
+The site is ready for WebMCP, the proposed standard that lets the AI agent in a visitor's browser use typed tools instead of reading and clicking the page. Supported today in Chrome and Edge origin trials, Opera AI and ChatGPT Desktop; Chrome plans to ship it in Chrome 162. In other browsers nothing runs.
+
+- Four tools from `src/behaviors/webmcp.ts`: `get_company_contact`, `open_site_page`, `start_contact_request`, and `list_open_roles` on Careers. They read the footer, navigation and job list, so they follow content edits.
+- Two form tools from markup: `draft_contact_message` and `draft_subcontractor_inquiry`. Agents fill the form; the visitor presses the button. Never add `toolautosubmit`.
+- `src/behaviors/webmcp-host.ts` maps each tool to the browser's API shape (Chrome's `document.modelContext` or the W3C draft's `window.toolManager`). When the API changes, change this file only.
+
+Plan, tool table, browser status and the WordPress steps (form plugin attributes, honeypots, Permissions Policy, origin trial token): [`tasks/webmcp.md`](tasks/webmcp.md).
 
 ## Review-only scaffolding to replace
 

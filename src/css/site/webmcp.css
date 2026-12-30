@@ -1,0 +1,14 @@
+/* ---------------------------------------------------------------- WebMCP: agent-filled forms
+   When a browser agent fills a form through its WebMCP tool (toolname on the <form>), the
+   browser matches :tool-form-active on the form and :tool-submit-active on its submit
+   button until the form is submitted, reset or the agent cancels. These replace the
+   browser's default dashed outline with the site's focus ring. Each selector stays in its
+   own rule: a browser without WebMCP drops the rule rather than a whole selector list. */
+form:tool-form-active {
+  outline: 2px dashed var(--focus-ring);
+  outline-offset: var(--space-3);
+}
+button:tool-submit-active {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}

@@ -12,6 +12,7 @@ import './css/site/coverage.css';
 import './css/site/coverage-offices.css';
 import './css/site/route.css';
 import './css/site/line-art.css';
+import './css/site/webmcp.css';
 import './css/site/pages/home.css';
 import './css/site/pages/about.css';
 import './css/site/pages/services.css';
@@ -27,6 +28,7 @@ import { netlifyForms } from './behaviors/netlify-forms';
 import { prefill } from './behaviors/prefill';
 import { revealSeen } from './behaviors/reveal-seen';
 import { sceneToggle } from './behaviors/scene-toggle';
+import { webmcp } from './behaviors/webmcp';
 
 function boot(): void {
   revealSeen();
@@ -36,6 +38,7 @@ function boot(): void {
   lineArt();
   coverageOffices();
   void loadEnhancements(document, window, IntegrityDS);
+  void webmcp();
 }
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot, { once: true });

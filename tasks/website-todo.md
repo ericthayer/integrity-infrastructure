@@ -38,6 +38,8 @@ Decisions: production is WordPress, built by another developer team; the theme o
 
 Verification (2026-10-19): `npm run verify` passes (64 unit tests, design checks, 39 production tests); production QA on the seven pages and the 404 at 390 and 1280: 0 axe violations, no overflow, no console errors, no failed requests.
 
+- [x] WebMCP tools for browser agents (2026-12-30): four site tools and the two forms as declarative tools, no effect without WebMCP. Plan and WordPress steps in `tasks/webmcp.md`.
+
 ## Owned by the WordPress developers
 
 - Theme or builder, hosting, deployment and indexing config (remove `noindex` and the review `netlify.toml` rules; the concept prototypes, brand boards and `/reference/` are not part of the site).
@@ -49,3 +51,4 @@ Verification (2026-10-19): `npm run verify` passes (64 unit tests, design checks
 - Fold the website components (lit page header, coverage map, route diagram, testimonial set, offices, scene toggle, topic fields, reveal-seen) into `src/ds/components/` previews and the design-system export, if the developers want classic bundles that include the website layer.
 - A shared `.ii-form-shell` for the Contact and Subcontractors form panels.
 - Client inputs listed in the spec, section 9.
+- Enforce `minlength` on values set by script (agent fill, URL prefill), see `tasks/webmcp.md`.

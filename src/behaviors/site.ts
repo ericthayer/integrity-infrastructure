@@ -5,6 +5,7 @@ import type { IconName, IntegrityDSApi, PaylocityJob, FiberSceneOptions } from '
 import type { gsap as Gsap } from 'gsap';
 import type { ScrollTrigger as ScrollTriggerPlugin } from 'gsap/ScrollTrigger';
 import type * as Three from 'three';
+import { isAgentSubmit } from './webmcp-host';
 
 type ThreeModule = typeof import('three');
 type FormControl = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
@@ -229,6 +230,11 @@ export function forms(root: ParentNode = doc): void {
       hosts().forEach(h => { const r = validate(h); if (r) errors.push(r); });
       if (errors.length) {
         e.preventDefault();
+        // WebMCP: an agent that submitted the form gets the same fix-it messages.
+        if (isAgentSubmit(e)) e.respondWith(Promise.resolve({
+          sent: false,
+          fix: errors.map(r => ({ field: r.control.getAttribute('name') || r.control.id, error: (r.host.querySelector<HTMLElement>('.ii-field__error')?.textContent || '').trim().replace(/^Error:\s*/, '') })),
+        }));
         if (summary) {
           const list = summary.querySelector<HTMLElement>('[data-ii-error-list]');
           if (list) list.innerHTML = errors.map(r => {
